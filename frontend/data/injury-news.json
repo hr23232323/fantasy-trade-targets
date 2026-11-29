@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T14:17:56.681Z",
+  "updatedAt": "2026-11-29T02:09:32.395Z",
   "week": 12,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-11-28T14:17:56.681Z"
+    "publishedAt": "2026-11-29T02:09:32.395Z"
   },
   "updates": [
     {
@@ -16,17 +16,17 @@
       "projectionFactor": 0
     },
     {
-      "slug": "bhayshul-tuten-rb",
-      "status": "Out",
-      "injury": "Ankle",
-      "detail": "Bhayshul Tuten is listed out on the Week 12 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
       "slug": "parker-washington-wr",
       "status": "Out",
       "injury": "Shoulder",
       "detail": "Parker Washington is listed out on the Week 12 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "bhayshul-tuten-rb",
+      "status": "Out",
+      "injury": "Ankle",
+      "detail": "Bhayshul Tuten is listed out on the Week 12 team report because of an ankle injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0
     },
     {
