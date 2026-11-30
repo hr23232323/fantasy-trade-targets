@@ -1,11 +1,11 @@
 import manifest from "../../../data/start-sit-comparisons.json";
-import { getTeamByAbbr } from "./team-data";
+import { getTeamByAbbr, teamRelease } from "./team-data";
 import { nflversePlayerRelease } from "./nflverse";
 import { getPlayerPage } from "./player-pages";
 import { getInjuryNewsUpdate } from "./injury-news";
 import { getReviewedAvailability } from "./availability";
 import { projectPlayerWeek, projectionWinner, startSitScoringFormats, type StartSitProjection } from "./start-sit-model.mjs";
-import { getWeeklyMatchups, matchupIsComplete, regularSeasonWeeks } from "./weekly-matchups";
+import { findPlanningWeek } from "./weekly-publication.mjs";
 
 export type StartSitConfig = {
   slug: string;
@@ -23,9 +23,7 @@ export type StartSitPlayerOption = {
   team: string | null;
 };
 
-export const activeStartSitWeek = regularSeasonWeeks.find((week) =>
-  getWeeklyMatchups(week).some((matchup) => !matchupIsComplete(matchup)),
-) ?? 18;
+export const activeStartSitWeek = findPlanningWeek(teamRelease.teams, teamRelease.capturedAt);
 
 export const startSitComparisons = (manifest as StartSitConfig[]).filter((comparison) =>
   Boolean(getPlayerPage(comparison.leftSlug) && getPlayerPage(comparison.rightSlug) &&

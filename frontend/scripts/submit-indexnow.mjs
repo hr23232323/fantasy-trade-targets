@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { publishedPlanningWeeks } from "../src/app/lib/weekly-publication.mjs";
 
 const host = "fantasytradetarget.com";
 const baseUrl = `https://${host}`;
@@ -134,17 +135,18 @@ for (let week = 1; week <= 18; week += 1) {
 }
 const teamAliases = { LA: "LAR", SFO: "SF", TBB: "TB", OAK: "LV", SD: "LAC", STL: "LAR" };
 const canonicalTeam = (abbr) => teamAliases[abbr] ?? abbr;
-const matchupExperimentPaths = [];
-const seenWeekOneGames = new Set();
+const publishedMatchupPaths = [];
+const publishedMatchupWeekSet = new Set(publishedPlanningWeeks(teamRelease.teams, teamRelease.capturedAt));
+const seenPublishedGames = new Set();
 for (const team of Object.values(teamRelease.teams)) {
-  for (const game of team.schedule.filter((candidate) => candidate.week === 1)) {
-    if (seenWeekOneGames.has(game.gameId)) continue;
-    seenWeekOneGames.add(game.gameId);
+  for (const game of team.schedule.filter((candidate) => publishedMatchupWeekSet.has(candidate.week))) {
+    if (seenPublishedGames.has(game.gameId)) continue;
+    seenPublishedGames.add(game.gameId);
     const opponent = teamRelease.teams[canonicalTeam(game.opponentAbbr)];
     if (!opponent) continue;
     const away = game.site === "away" ? team : opponent;
     const home = game.site === "away" ? opponent : team;
-    matchupExperimentPaths.push(`/fantasy-football-matchups/week-1/${away.slug}-vs-${home.slug}`);
+    publishedMatchupPaths.push(`/fantasy-football-matchups/week-${game.week}/${away.slug}-vs-${home.slug}`);
   }
 }
 const injuryWeeks = [...new Set(Object.values(nflversePlayerRelease.players)
@@ -218,7 +220,7 @@ const changedPaths = [
   "/scoring/standard-vs-ppr-player-values",
   ...scoringResearchPaths,
   ...weeklyMatchupPaths,
-  ...matchupExperimentPaths,
+  ...publishedMatchupPaths,
   ...scheduleRatingPaths,
   ...positionSchedulePaths,
   ...positionWeekSchedulePaths,

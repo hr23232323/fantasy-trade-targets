@@ -8,7 +8,7 @@ import { scoringResearchPageSlugs } from "./lib/scoring-research-pages";
 import { positionScheduleSlugs, positionWeekScheduleSlugs, scheduleRatingSlugs } from "./lib/schedule-ratings";
 import { teamRelease, teams } from "./lib/team-data";
 import { publishedUsageWeeks, usagePositionConfigs, usageWeekPath } from "./lib/usage-reports";
-import { matchupExperimentGames, weeklyMatchupSlugs } from "./lib/weekly-matchups";
+import { publishedMatchupGames, weeklyMatchupSlugs } from "./lib/weekly-matchups";
 import { nflversePlayerRelease } from "./lib/nflverse";
 import { injuryReportWeeks, injuryWeekPath } from "./lib/injuries";
 import { startSitComparisons, startSitPath } from "./lib/start-sit";
@@ -211,7 +211,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${BASE_URL}/fantasy-football-matchups/${slug}`,
       lastModified: teamRelease.capturedAt,
     })),
-    ...matchupExperimentGames.map(({ weekSlug, gameSlug }) => ({
+    ...publishedMatchupGames.map(({ weekSlug, gameSlug }) => ({
       url: `${BASE_URL}/fantasy-football-matchups/${weekSlug}/${gameSlug}`,
       lastModified: teamRelease.capturedAt,
     })),

@@ -1,9 +1,11 @@
 import { canonicalTeamAbbr, getTeamByAbbr, teamRelease, teams } from "./team-data";
 import type { TeamGame, TeamProfile } from "../types/Team";
+import { findPlanningWeek, publishedPlanningWeeks } from "./weekly-publication.mjs";
 
 export const regularSeasonWeeks = Array.from({ length: 18 }, (_, index) => index + 1);
 export const weeklyMatchupSlugs = regularSeasonWeeks.map((week) => `week-${week}`);
-export const matchupExperimentWeek = 1;
+export const activeMatchupWeek = findPlanningWeek(teamRelease.teams, teamRelease.capturedAt);
+export const publishedMatchupWeeks = publishedPlanningWeeks(teamRelease.teams, teamRelease.capturedAt);
 
 export type WeeklyMatchup = {
   gameId: string;
@@ -71,17 +73,17 @@ export function matchupGameSlug(matchup: WeeklyMatchup) {
   return `${matchup.away.slug}-vs-${matchup.home.slug}`;
 }
 
-export const matchupExperimentGames = getWeeklyMatchups(matchupExperimentWeek).map(
-  (matchup) => ({
+export const publishedMatchupGames = publishedMatchupWeeks.flatMap((week) =>
+  getWeeklyMatchups(week).map((matchup) => ({
     weekSlug: `week-${matchup.week}`,
     gameSlug: matchupGameSlug(matchup),
     gameId: matchup.gameId,
-  }),
+  })),
 );
 
-export function getMatchupExperimentGame(weekSlug: string, gameSlug: string) {
+export function getPublishedMatchupGame(weekSlug: string, gameSlug: string) {
   const week = weekFromSlug(weekSlug);
-  if (week !== matchupExperimentWeek) return null;
+  if (!week || !publishedMatchupWeeks.includes(week)) return null;
   return getWeeklyMatchups(week).find(
     (matchup) => matchupGameSlug(matchup) === gameSlug,
   ) ?? null;

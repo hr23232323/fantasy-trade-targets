@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { findPlanningWeek } from "../src/app/lib/weekly-publication.mjs";
 
 const [hub, detail, gameDetail, data, sitemap, indexNow, home, footer, release] = await Promise.all([
   readFile(new URL("../src/app/fantasy-football-matchups/page.tsx", import.meta.url), "utf8"),
@@ -56,21 +57,24 @@ test("weekly matchup pages are crawlable and connected to the site", () => {
   assert.match(footer, /\["Weekly matchups", "\/fantasy-football-matchups"\]/);
 });
 
-test("the Week 1 experiment publishes every individual game and links from the slate", () => {
+test("individual matchup pages publish through the active planning week and link from every published slate", () => {
+  const activeWeek = findPlanningWeek(release.teams, release.capturedAt);
   const uniqueGames = new Set(
     Object.values(release.teams)
       .flatMap((team) => team.schedule)
-      .filter((game) => game.week === 1)
+      .filter((game) => game.week <= activeWeek)
       .map((game) => game.gameId),
   );
-  assert.equal(uniqueGames.size, 16);
-  assert.match(data, /matchupExperimentWeek = 1/);
-  assert.match(data, /matchupExperimentGames/);
+  assert.ok(activeWeek >= 1 && activeWeek <= 18);
+  assert.ok(uniqueGames.size >= activeWeek * 13);
+  assert.match(data, /publishedMatchupWeeks = publishedPlanningWeeks/);
+  assert.match(data, /publishedMatchupGames/);
   assert.match(data, /matchupGameSlug/);
+  assert.match(data, /getPublishedMatchupGame/);
   assert.match(detail, /Open this matchup/);
   assert.match(gameDetail, /generateStaticParams/);
-  assert.match(gameDetail, /game_matchup_experiment_viewed/);
+  assert.match(gameDetail, /weekly_game_matchup_viewed/);
   assert.match(gameDetail, /not an injury report, projection, start\/sit recommendation, or betting pick/i);
-  assert.match(sitemap, /matchupExperimentGames\.map/);
-  assert.match(indexNow, /matchupExperimentPaths/);
+  assert.match(sitemap, /publishedMatchupGames\.map/);
+  assert.match(indexNow, /publishedMatchupPaths/);
 });

@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { projectPlayerWeek } from "../src/app/lib/start-sit-model.mjs";
+import { findPlanningWeek } from "../src/app/lib/weekly-publication.mjs";
 
 const BASELINE_WEEK = 5;
 const BASE_TARGET_COUNT = 350;
@@ -13,9 +14,7 @@ const [existing, nflverse, teams, playerPages, publicRelease, injuryNews] = awai
   readJson("../data/public-release.json"),
   readJson("../data/injury-news.json"),
 ]);
-const activeWeek = Array.from({ length: 18 }, (_, index) => index + 1).find((week) =>
-  Object.values(teams.teams).some((team) => team.schedule.some((game) => game.week === week && game.result === null)),
-) ?? 18;
+const activeWeek = findPlanningWeek(teams.teams, teams.capturedAt);
 const injuryNewsBySlug = new Map(injuryNews.week === activeWeek ? injuryNews.updates.map((update) => [update.slug, update]) : []);
 const targetCount = BASE_TARGET_COUNT + Math.max(0, activeWeek - BASELINE_WEEK) * WEEKLY_ADDITION_COUNT;
 const pageBySlug = new Map(playerPages.map((player) => [player.slug, player]));

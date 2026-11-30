@@ -17,8 +17,8 @@ import {
   readableSurface,
 } from "../../../lib/team-data";
 import {
-  getMatchupExperimentGame,
-  matchupExperimentGames,
+  getPublishedMatchupGame,
+  publishedMatchupGames,
   matchupIsComplete,
   weeklyMatchupRelease,
   type WeeklyMatchup,
@@ -32,7 +32,7 @@ type PageProps = { params: Promise<{ slug: string; gameSlug: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return matchupExperimentGames.map(({ weekSlug, gameSlug }) => ({
+  return publishedMatchupGames.map(({ weekSlug, gameSlug }) => ({
     slug: weekSlug,
     gameSlug,
   }));
@@ -40,7 +40,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug, gameSlug } = await params;
-  const matchup = getMatchupExperimentGame(slug, gameSlug);
+  const matchup = getPublishedMatchupGame(slug, gameSlug);
   if (!matchup) return {};
   return buildPageMetadata({
     title: `${matchup.away.nickname} vs. ${matchup.home.nickname} Fantasy Football Matchup — Week ${matchup.week}`,
@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function MatchupExperimentPage({ params }: PageProps) {
   const { slug, gameSlug } = await params;
-  const matchup = getMatchupExperimentGame(slug, gameSlug);
+  const matchup = getPublishedMatchupGame(slug, gameSlug);
   if (!matchup) notFound();
 
   const market = await getMarket({
@@ -74,10 +74,9 @@ export default async function MatchupExperimentPage({ params }: PageProps) {
   return (
     <>
       <AnalyticsPageView
-        eventName="game_matchup_experiment_viewed"
+        eventName="weekly_game_matchup_viewed"
         properties={{
-          experiment: "week_1_game_matchups",
-          experiment_cohort: "2026_week_1",
+          content_cohort: `2026_week_${matchup.week}`,
           week: matchup.week,
           game_id: matchup.gameId,
           away_team: matchup.away.abbr,

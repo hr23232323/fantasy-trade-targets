@@ -282,6 +282,13 @@ Also retain:
 - Do not publish sports-betting pages without permitted data, explicit timestamps or historical labels, freshness enforcement, consumer disclosures, and a review of the intended jurisdiction and use case.
 - Do not publish start/sit pages until all required inputs below pass freshness and backtest gates.
 
+### Weekly rollover policy
+
+- Lineup-planning pages advance at 6:00 a.m. ET on Monday, after the main Sunday slate, even when the final game of the old week has not been graded yet.
+- Injury claims remain attached to the latest team-issued report week. The injury hub may announce that the next report is pending, but projections must not carry an old designation into a new week.
+- Weekly matchup hubs remain archived. Individual game pages publish cumulatively through the active planning week so previously indexed URLs do not disappear during rollover.
+- The scheduled release regenerates start/sit pairings and rebuilds all weekly pages from the validated schedule timestamp; the rollover must not depend on a manual code edit.
+
 ## Start/sit launch gate — V1 lineup lean
 
 Start/sit is the largest adjacent search opportunity, but it remains a product/data experiment before it becomes a large template. The initial public cohort requires:
