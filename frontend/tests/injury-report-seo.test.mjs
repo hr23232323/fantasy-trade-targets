@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
-import { findActiveWeek, selectWeeklyInjuryUpdates, validateInjuryNewsRelease } from "../src/app/lib/injury-publication.mjs";
+import { findActiveWeek, selectPublishableInjuryWeek, selectWeeklyInjuryUpdates, validateInjuryNewsRelease } from "../src/app/lib/injury-publication.mjs";
 
 const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 const [release, teams, playerPages, publicRelease, news, page, archive, table, playerPerformance, injuries, newsLibrary, sitemap, indexNow, refresh, generator, workflow] = await Promise.all([
@@ -39,11 +39,11 @@ test("injury histories are bounded, newest-first weekly source records", () => {
   assert.match(refresh, /injuryHistory/);
 });
 
-test("priority injury updates are sourced, bounded, and expire with the target week", () => {
+test("priority injury updates are sourced, bounded, and never run ahead of the available report week", () => {
   const activeWeek = findActiveWeek(teams.teams);
   assert.equal(news.schemaVersion, 2);
-  assert.equal(news.week, activeWeek);
-  assert.equal(news.updatedAt, release.capturedAt);
+  assert.ok(news.week <= activeWeek);
+  assert.ok(Date.parse(news.updatedAt) <= Date.parse(release.capturedAt));
   assert.ok(news.week >= 1 && news.week <= 18);
   assert.ok(Date.parse(news.updatedAt));
   assert.match(news.source.url, /^https:\/\//);
@@ -56,23 +56,31 @@ test("priority injury updates are sourced, bounded, and expire with the target w
   }
   assert.match(newsLibrary, /injuryNewsRelease\.week !== week/);
   assert.match(news.source.name, /nflverse/i);
-  assert.match(generator, /selectWeeklyInjuryUpdates/);
+  assert.match(generator, /selectPublishableInjuryWeek/);
   assert.match(workflow, /Refresh current-week injury highlights/);
   assert.match(workflow, /frontend\/data\/injury-news\.json/);
 });
 
-test("weekly injury highlights rank current reports and never carry stale rows", () => {
+test("weekly injury highlights rank the latest complete report and never relabel stale rows", () => {
   const activeWeek = findActiveWeek(teams.teams);
+  const selected = selectPublishableInjuryWeek({
+    players: release.players,
+    playerPages,
+    marketPlayers: publicRelease.playerMarkets["redraft:1:0"].data,
+    activeWeek,
+  });
+  assert.ok(selected);
+  assert.equal(news.week, selected.week);
   const updates = selectWeeklyInjuryUpdates({
     players: release.players,
     playerPages,
     marketPlayers: publicRelease.playerMarkets["redraft:1:0"].data,
-    week: activeWeek,
+    week: selected.week,
   });
   assert.deepEqual(updates, news.updates);
   assert.ok(updates.length >= 5);
   for (const update of updates) {
-    assert.ok(release.players[update.slug].injuryHistory.some(({ week }) => week === activeWeek));
+    assert.ok(release.players[update.slug].injuryHistory.some(({ week }) => week === selected.week));
     assert.doesNotMatch(update.injury, /not injury related|personal matter/i);
   }
   validateInjuryNewsRelease(news, release.players);

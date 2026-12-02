@@ -2,23 +2,36 @@ import { readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import {
   findActiveWeek,
-  selectWeeklyInjuryUpdates,
+  selectPublishableInjuryWeek,
   validateInjuryNewsRelease,
 } from "../src/app/lib/injury-publication.mjs";
 
-const [nflverse, teams, playerPages, publicRelease] = await Promise.all([
+const [nflverse, teams, playerPages, publicRelease, previousRelease] = await Promise.all([
   readJson("../data/nflverse-player-release.json"),
   readJson("../data/team-release.json"),
   readJson("../data/player-pages.json"),
   readJson("../data/public-release.json"),
+  readJson("../data/injury-news.json"),
 ]);
-const week = findActiveWeek(teams.teams);
-const updates = selectWeeklyInjuryUpdates({
+const activeWeek = findActiveWeek(teams.teams);
+const selection = selectPublishableInjuryWeek({
   players: nflverse.players,
   playerPages,
   marketPlayers: publicRelease.playerMarkets["redraft:1:0"].data,
-  week,
+  activeWeek,
 });
+if (!selection) {
+  validateInjuryNewsRelease(previousRelease, nflverse.players);
+  console.log(`Preserved Week ${previousRelease.week} injury highlights; Week ${activeWeek} does not have a complete report yet.`);
+  process.exit(0);
+}
+const { week, updates } = selection;
+const unchanged = previousRelease.week === week && JSON.stringify(previousRelease.updates) === JSON.stringify(updates);
+if (unchanged) {
+  validateInjuryNewsRelease(previousRelease, nflverse.players);
+  console.log(`Preserved Week ${week} injury highlights; Week ${activeWeek} is still awaiting a complete new report.`);
+  process.exit(0);
+}
 const release = {
   schemaVersion: 2,
   updatedAt: nflverse.capturedAt,

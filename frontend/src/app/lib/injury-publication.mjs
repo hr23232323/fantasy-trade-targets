@@ -8,6 +8,20 @@ export function findActiveWeek(teams) {
   ) ?? 18;
 }
 
+export function selectPublishableInjuryWeek({
+  players,
+  playerPages,
+  marketPlayers,
+  activeWeek,
+  minimumUpdates = 5,
+}) {
+  for (let week = activeWeek; week >= 1; week -= 1) {
+    const updates = selectWeeklyInjuryUpdates({ players, playerPages, marketPlayers, week });
+    if (updates.length >= minimumUpdates) return { week, updates };
+  }
+  return null;
+}
+
 export function selectWeeklyInjuryUpdates({
   players,
   playerPages,
