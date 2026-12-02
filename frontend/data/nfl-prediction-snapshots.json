@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "modelVersion": "ftt-nfl-prediction-2026.10.1",
-  "releaseId": "ftt-nfl-predictions-20261202T002042Z",
-  "capturedAt": "2026-12-02T00:20:42.438Z",
-  "sourceReleaseId": "ftt-teams-20261202T002042Z",
+  "releaseId": "ftt-nfl-predictions-20261202T003459Z",
+  "capturedAt": "2026-12-02T00:34:59.026Z",
+  "sourceReleaseId": "ftt-teams-20261202T003459Z",
   "activeWeek": 13,
   "publishedWeeks": [
     5,
@@ -3231,7 +3231,7 @@
     "2026_13_KC_LA": {
       "gameId": "2026_13_KC_LA",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "LAR",
       "awayAbbr": "KC",
@@ -3259,7 +3259,7 @@
     "2026_13_DET_ATL": {
       "gameId": "2026_13_DET_ATL",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "ATL",
       "awayAbbr": "DET",
@@ -3287,7 +3287,7 @@
     "2026_13_JAX_CHI": {
       "gameId": "2026_13_JAX_CHI",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "CHI",
       "awayAbbr": "JAX",
@@ -3315,7 +3315,7 @@
     "2026_13_CIN_CLE": {
       "gameId": "2026_13_CIN_CLE",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "CLE",
       "awayAbbr": "CIN",
@@ -3343,7 +3343,7 @@
     "2026_13_GB_NO": {
       "gameId": "2026_13_GB_NO",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "NO",
       "awayAbbr": "GB",
@@ -3371,7 +3371,7 @@
     "2026_13_LAC_TB": {
       "gameId": "2026_13_LAC_TB",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "TB",
       "awayAbbr": "LAC",
@@ -3399,7 +3399,7 @@
     "2026_13_SF_NYG": {
       "gameId": "2026_13_SF_NYG",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "NYG",
       "awayAbbr": "SF",
@@ -3427,7 +3427,7 @@
     "2026_13_WAS_TEN": {
       "gameId": "2026_13_WAS_TEN",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "TEN",
       "awayAbbr": "WAS",
@@ -3455,7 +3455,7 @@
     "2026_13_PHI_ARI": {
       "gameId": "2026_13_PHI_ARI",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "ARI",
       "awayAbbr": "PHI",
@@ -3483,7 +3483,7 @@
     "2026_13_MIA_DEN": {
       "gameId": "2026_13_MIA_DEN",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "DEN",
       "awayAbbr": "MIA",
@@ -3511,7 +3511,7 @@
     "2026_13_BUF_NE": {
       "gameId": "2026_13_BUF_NE",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "NE",
       "awayAbbr": "BUF",
@@ -3539,7 +3539,7 @@
     "2026_13_CAR_MIN": {
       "gameId": "2026_13_CAR_MIN",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "MIN",
       "awayAbbr": "CAR",
@@ -3567,7 +3567,7 @@
     "2026_13_HOU_PIT": {
       "gameId": "2026_13_HOU_PIT",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "PIT",
       "awayAbbr": "HOU",
@@ -3595,7 +3595,7 @@
     "2026_13_DAL_SEA": {
       "gameId": "2026_13_DAL_SEA",
       "week": 13,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "SEA",
       "awayAbbr": "DAL",
@@ -3623,7 +3623,7 @@
     "2026_14_MIN_NE": {
       "gameId": "2026_14_MIN_NE",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "NE",
       "awayAbbr": "MIN",
@@ -3651,7 +3651,7 @@
     "2026_14_ATL_CLE": {
       "gameId": "2026_14_ATL_CLE",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "CLE",
       "awayAbbr": "ATL",
@@ -3679,7 +3679,7 @@
     "2026_14_TB_BAL": {
       "gameId": "2026_14_TB_BAL",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "BAL",
       "awayAbbr": "TB",
@@ -3707,7 +3707,7 @@
     "2026_14_NO_CAR": {
       "gameId": "2026_14_NO_CAR",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "CAR",
       "awayAbbr": "NO",
@@ -3735,7 +3735,7 @@
     "2026_14_CHI_MIA": {
       "gameId": "2026_14_CHI_MIA",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "MIA",
       "awayAbbr": "CHI",
@@ -3763,7 +3763,7 @@
     "2026_14_KC_CIN": {
       "gameId": "2026_14_KC_CIN",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "CIN",
       "awayAbbr": "KC",
@@ -3791,7 +3791,7 @@
     "2026_14_DEN_NYJ": {
       "gameId": "2026_14_DEN_NYJ",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "NYJ",
       "awayAbbr": "DEN",
@@ -3819,7 +3819,7 @@
     "2026_14_TEN_DET": {
       "gameId": "2026_14_TEN_DET",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "DET",
       "awayAbbr": "TEN",
@@ -3847,7 +3847,7 @@
     "2026_14_HOU_WAS": {
       "gameId": "2026_14_HOU_WAS",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "WAS",
       "awayAbbr": "HOU",
@@ -3875,7 +3875,7 @@
     "2026_14_IND_PHI": {
       "gameId": "2026_14_IND_PHI",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "PHI",
       "awayAbbr": "IND",
@@ -3903,7 +3903,7 @@
     "2026_14_LAC_LV": {
       "gameId": "2026_14_LAC_LV",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "LV",
       "awayAbbr": "LAC",
@@ -3931,7 +3931,7 @@
     "2026_14_LA_SF": {
       "gameId": "2026_14_LA_SF",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "SF",
       "awayAbbr": "LAR",
@@ -3959,7 +3959,7 @@
     "2026_14_NYG_SEA": {
       "gameId": "2026_14_NYG_SEA",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "SEA",
       "awayAbbr": "NYG",
@@ -3987,7 +3987,7 @@
     "2026_14_BUF_GB": {
       "gameId": "2026_14_BUF_GB",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "GB",
       "awayAbbr": "BUF",
@@ -4015,7 +4015,7 @@
     "2026_14_PIT_JAX": {
       "gameId": "2026_14_PIT_JAX",
       "week": 14,
-      "capturedAt": "2026-12-02T00:20:42.438Z",
+      "capturedAt": "2026-12-02T00:34:59.026Z",
       "status": "pregame",
       "homeAbbr": "JAX",
       "awayAbbr": "PIT",
