@@ -200,11 +200,6 @@
     "rightSlug": "trevor-lawrence-qb"
   },
   {
-    "slug": "patrick-mahomes-for-tyler-shough",
-    "leftSlug": "patrick-mahomes-qb",
-    "rightSlug": "tyler-shough-qb"
-  },
-  {
     "slug": "colston-loveland-for-tyler-warren",
     "leftSlug": "colston-loveland-te",
     "rightSlug": "tyler-warren-te"
@@ -248,5 +243,10 @@
     "slug": "christian-mccaffrey-for-jamarr-chase",
     "leftSlug": "christian-mccaffrey-rb",
     "rightSlug": "jamarr-chase-wr"
+  },
+  {
+    "slug": "amon-ra-st-brown-for-kenneth-walker",
+    "leftSlug": "amon-ra-st-brown-wr",
+    "rightSlug": "kenneth-walker-rb"
   }
 ]

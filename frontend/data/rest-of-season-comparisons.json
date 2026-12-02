@@ -119,13 +119,6 @@
     "selectionReason": "Two high-interest quarterbacks close enough in the current rest-of-season model to create a real roster or trade decision."
   },
   {
-    "slug": "patrick-mahomes-vs-tyler-shough",
-    "leftSlug": "patrick-mahomes-qb",
-    "rightSlug": "tyler-shough-qb",
-    "position": "QB",
-    "selectionReason": "Two high-interest quarterbacks close enough in the current rest-of-season model to create a real roster or trade decision."
-  },
-  {
     "slug": "bijan-robinson-vs-jahmyr-gibbs",
     "leftSlug": "bijan-robinson-rb",
     "rightSlug": "jahmyr-gibbs-rb",
@@ -698,5 +691,12 @@
     "rightSlug": "sam-laporta-te",
     "position": "TE",
     "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "dak-prescott-vs-josh-allen",
+    "leftSlug": "dak-prescott-qb",
+    "rightSlug": "josh-allen-qb",
+    "position": "QB",
+    "selectionReason": "Two high-interest quarterbacks close enough in the current rest-of-season model to create a real roster or trade decision."
   }
 ]
