@@ -30,7 +30,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const leader = decision.winner.side === "left" ? decision.left : decision.right;
   const trailer = decision.winner.side === "left" ? decision.right : decision.left;
   const title = `${left.name} or ${right.name}: Who Should I Start Week ${activeStartSitWeek}?`;
-  const description = `Start ${leader.name} in Week ${activeStartSitWeek}. ${leader.name} projects for ${leader.projection.median.toFixed(1)} Half PPR points vs. ${trailer.projection.median.toFixed(1)} for ${trailer.name}. Compare PPR, Half PPR and Standard.`;
+  const availability = [decision.left, decision.right]
+    .filter((side) => side.projection.availabilityApplied)
+    .map((side) => `${side.name}: ${side.projection.availability}`)
+    .join("; ");
+  const description = `Start ${leader.name} in Week ${activeStartSitWeek}. Half PPR: ${leader.projection.median.toFixed(1)}–${trailer.projection.median.toFixed(1)}. Matchups: ${decision.left.name} vs. ${decision.left.opponent ?? "TBD"}; ${decision.right.name} vs. ${decision.right.opponent ?? "TBD"}.${availability ? ` Status: ${availability}.` : ""}`;
   return {
     title,
     description,

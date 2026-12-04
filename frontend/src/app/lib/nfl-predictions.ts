@@ -124,8 +124,18 @@ export function moneylinePick(game: PredictionGame) {
   const picked = winner(game);
   if (!picked) return null;
   const odds = picked.abbr === game.home.abbr ? game.snapshot.market.homeMoneyline : game.snapshot.market.awayMoneyline;
-  const probability = picked.abbr === game.home.abbr ? game.snapshot.homeWinProbability : 1 - (game.snapshot.homeWinProbability ?? 0.5);
+  const homeProbability = game.snapshot.homeWinProbability ?? 0.5;
+  const probability = picked.abbr === game.home.abbr ? homeProbability : 1 - homeProbability;
   return { team: picked, odds, probability };
+}
+
+export function topMoneylinePick(week: number) {
+  return getPredictionGamesForWeek(week)
+    .flatMap((game) => {
+      const pick = moneylinePick(game);
+      return pick ? [{ game, pick }] : [];
+    })
+    .sort((left, right) => right.pick.probability - left.pick.probability)[0] ?? null;
 }
 
 export function gameResult(game: PredictionGame) {

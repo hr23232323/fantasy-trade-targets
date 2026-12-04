@@ -86,7 +86,8 @@ test("ROS comparison pages answer the question directly and support the next dec
   assert.match(hub, /PPR, Half PPR and Standard/);
 
   assert.match(detail, /dynamicParams = false/);
-  assert.match(detail, /Rest of Season\? \(2026\)/);
+  assert.match(detail, /Rest of Season\? Week \$\{restOfSeasonWeek\}/);
+  assert.match(detail, /Prefer \$\{leader\.name\} for the rest of 2026/);
   assert.match(detail, /rest_of_season_comparison_viewed/);
   assert.match(detail, /"@type": "WebPage"/);
   assert.match(detail, /"@type": "FAQPage"/);

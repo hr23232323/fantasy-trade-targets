@@ -155,5 +155,7 @@ test("start/sit metadata preserves the winning question title and answers in the
   assert.doesNotMatch(library, /startSitAnswerTitleSlugs/);
   assert.doesNotMatch(detail, /startSitAnswerTitleSlugs/);
   assert.match(detail, /Who Should I Start Week \$\{activeStartSitWeek\}/);
-  assert.match(detail, /projects for \$\{leader\.projection\.median/);
+  assert.match(detail, /Half PPR: \$\{leader\.projection\.median/);
+  assert.match(detail, /Matchups: \$\{decision\.left\.name\} vs\./);
+  assert.match(detail, /filter\(\(side\) => side\.projection\.availabilityApplied\)/);
 });

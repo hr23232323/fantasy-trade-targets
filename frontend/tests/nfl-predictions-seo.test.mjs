@@ -30,10 +30,12 @@ const [teams, release, generator, hub, weekPage, gamePage, sharedPage, poolPage,
   read("../../docs/SEO_EXPERIMENT_PLAYBOOK.md"),
 ]);
 
-test("the betting decision family retains archives and advances through the current preview week", () => {
+test("the betting decision family retains archives and publishes a four-week planning runway", () => {
   assert.ok(release.activeWeek >= 5 && release.activeWeek <= 18);
   assert.ok(release.publishedWeeks.includes(release.activeWeek));
-  assert.ok(release.publishedWeeks.includes(Math.min(release.activeWeek + 1, 18)));
+  for (let week = release.activeWeek; week <= Math.min(release.activeWeek + 4, 18); week += 1) {
+    assert.ok(release.publishedWeeks.includes(week), `Week ${week} should be published`);
+  }
   assert.deepEqual([...release.publishedWeeks].sort((left, right) => left - right), release.publishedWeeks);
   assert.equal(new Set(Object.keys(release.games)).size, Object.keys(release.games).length);
   assert.ok(Object.keys(release.games).length >= 29);
@@ -64,8 +66,8 @@ test("every prediction uses validated market fields and bounded model outputs", 
   }
 });
 
-test("current and preview projections cannot leak their target-week results", () => {
-  for (const week of [release.activeWeek, Math.min(release.activeWeek + 1, 18)]) {
+test("current and future planning projections cannot leak their target-week results", () => {
+  for (let week = release.activeWeek; week <= Math.min(release.activeWeek + 4, 18); week += 1) {
     const before = buildWeekPredictions({ teams: teams.teams, week, capturedAt: teams.capturedAt });
     const modified = structuredClone(teams.teams);
     for (const team of Object.values(modified)) {
@@ -94,7 +96,8 @@ test("pregame snapshots lock at kickoff and never manufacture old picks", () => 
   assert.match(generator, /status: "result_only"/);
   assert.match(generator, /America\/New_York/);
   assert.match(generator, /publishedWeeks.*activeWeek/);
-  assert.match(generator, /previewWeek/);
+  assert.match(generator, /LOOKAHEAD_WEEKS = 4/);
+  assert.match(generator, /planningWeeks/);
   assert.doesNotMatch(generator, /Math\.random/);
 });
 
@@ -122,6 +125,9 @@ test("prediction pages answer every intent with AEO structure and consumer copy"
   assert.match(scoreRoute, /Score Predictions for Every Game/);
   assert.match(survivorRoute, /Survivor Picks & Win Probabilities/);
   assert.match(confidenceRoute, /Confidence Pool Picks & Rankings/);
+  assert.match(survivorRoute, /topMoneylinePick/);
+  assert.match(confidenceRoute, /topMoneylinePick/);
+  assert.match(library, /export function topMoneylinePick/);
   assert.match(confidenceHub, /Confidence Pool Picks This Week/);
   assert.match(confidenceHub, /currentPredictionWeek/);
   assert.match(confidenceHub, /pathOverride=\{PATH\}/);

@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const rightPage = getPlayerPage(comparison.rightSlug);
   if (!pair || !leftPage || !rightPage) return {};
   const { leader, trailer } = restOfSeasonLeader(pair.left, pair.right);
-  const title = `${leftPage.name} or ${rightPage.name} Rest of Season? (2026)`;
-  const description = `${leader.name} ranks ahead of ${trailer.name} rest of season in PPR: ${positionLabel(comparison.position)}${leader.formats.ppr.rank} vs. ${positionLabel(comparison.position)}${trailer.formats.ppr.rank}. Compare workload, form and schedule.`;
+  const title = `${leftPage.name} or ${rightPage.name} Rest of Season? Week ${restOfSeasonWeek}`;
+  const description = `Prefer ${leader.name} for the rest of 2026. PPR ranks after Week ${Math.max(0, restOfSeasonWeek - 1)}: ${positionLabel(comparison.position)}${leader.formats.ppr.rank} vs. ${positionLabel(comparison.position)}${trailer.formats.ppr.rank}. Compare workload and schedule.`;
   const path = restOfSeasonComparisonPath(comparison.slug);
   return { title, description, alternates: { canonical: path }, openGraph: { type: "article", url: path, title, description, images: [{ url: leftPage.image.src, width: leftPage.image.width, height: leftPage.image.height, alt: leftPage.image.alt }] }, twitter: { card: "summary_large_image", title, description, images: [leftPage.image.src] } };
 }

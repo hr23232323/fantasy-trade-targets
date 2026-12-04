@@ -1,6 +1,6 @@
 # SEO experiment and scale playbook
 
-Last updated: 2026-11-27
+Last updated: 2026-12-04
 Owner: Fantasy Trade Target
 
 ## The operating rule
@@ -33,11 +33,21 @@ Player comparisons are the control. They already earned page-one impressions and
 | E15: fantasy playoff schedules | “Who has the best fantasy playoff schedule?” / “What is Player X's playoff schedule?” | Overall planner, four position boards and 60 current-player outlooks | `playoff_schedule_viewed`, `playoff_schedule_filter_changed` and `playoff_player_outlook_viewed` | Proven and expanded after 1,095 clicks, 20,019 impressions and 5.47% CTR in the latest final 28-day window |
 | E16: ROS player comparisons | “Player A or Player B rest of season?” | One hub plus 100 curated same-position decisions | `rest_of_season_comparisons_viewed` plus `rest_of_season_comparison_viewed` | Proven and expanded after 1,207 clicks, 39,575 impressions, 3.05% CTR and average position 6.22 in the latest final 28-day window |
 | E22: redraft trade finder | “Should I trade Player A for Player B?” | One finder plus 50 reviewed one-for-one decisions | `trade_finder_viewed`, `trade_finder_submitted` and `trade_decision_viewed` | Expanded after the first six detail pages earned impressions at average position 6.3; new pairs preserve the original URLs and prioritize observed search demand |
-| E17: NFL picks and predictions | “NFL Week N picks / predictions / ATS / over-under” | One hub, three weekly boards and one file per game | `nfl_prediction_hub_viewed`, `nfl_prediction_week_viewed`, `nfl_ats_picks_viewed`, `nfl_totals_picks_viewed`, `nfl_game_prediction_viewed` | First 19-page cohort uses licensed nflverse lines plus a frozen-at-kickoff FTT model; new weeks append automatically |
-| E18: NFL pool and score decisions | “NFL score predictions / straight-up / survivor / confidence pool picks” | Four distinct weekly boards, an early next-week preview, and one evergreen current-week confidence page | `nfl_score_predictions_viewed`, `nfl_straight_up_picks_viewed`, `nfl_survivor_picks_viewed`, `nfl_confidence_pool_picks_viewed` | Weekly archives continue automatically; the proven confidence intent now has a stable “this week” destination without duplicating game evidence |
+| E17: NFL picks and predictions | “NFL Week N picks / predictions / ATS / over-under” | One hub, three weekly boards and one file per game | `nfl_prediction_hub_viewed`, `nfl_prediction_week_viewed`, `nfl_ats_picks_viewed`, `nfl_totals_picks_viewed`, `nfl_game_prediction_viewed` | Licensed nflverse lines plus a frozen-at-kickoff FTT model; archives remain stable and current refreshes publish a four-week planning runway |
+| E18: NFL pool and score decisions | “NFL score predictions / straight-up / survivor / confidence pool picks” | Four distinct weekly boards, a four-week planning runway, and one evergreen current-week confidence page | `nfl_score_predictions_viewed`, `nfl_straight_up_picks_viewed`, `nfl_survivor_picks_viewed`, `nfl_confidence_pool_picks_viewed` | Weekly archives continue automatically; survivor and confidence snippets expose the current top pick while the stable “this week” destination avoids duplicate evidence |
 | E19: NFL betting utilities and team trends | “odds calculator / NFL score predictor / NFL ATS records” | Two evergreen tools, one ATS hub and 32 team trend files | `odds_calculator_viewed`, `nfl_score_predictor_viewed`, `nfl_ats_records_viewed`, `nfl_team_betting_trends_viewed` | 35-page cohort uses deterministic odds math and completed-game nflverse records; team pages refresh after results publish |
 | E20: betting calculator suite | “parlay / no-vig / hedge / Kelly calculator” | One collection hub plus four distinct interactive tools | `betting_calculators_viewed`, `parlay_calculator_viewed`, `no_vig_calculator_viewed`, `hedge_calculator_viewed`, `kelly_calculator_viewed` | Five-page utility cohort uses only deterministic user-entered math; no live odds, accounts, wagers or affiliate flow |
 | E21: combination and line calculators | “round robin / arbitrage / teaser calculator” | Three distinct interactive tools plus implied-probability depth on the existing odds URL | `round_robin_calculator_viewed`, `arbitrage_calculator_viewed`, `teaser_calculator_viewed` | Three-page expansion uses user-entered prices only; implied-probability demand strengthens the canonical odds calculator instead of creating a duplicate URL |
+
+## December 4 scale and CTR decision
+
+- In the final November 5–December 2 window, the site earned 2,832 clicks from 134,664 impressions at 2.10% CTR and average position 9.49. The preceding 28 days earned 2,690 clicks from 187,542 impressions at 1.43% CTR. Click volume held while CTR improved materially, although visibility and average rank softened.
+- Rest-of-season comparisons remain the strongest scalable decision family at 930 clicks, 31,415 impressions, 2.96% CTR and average position 6.59. Their URLs stay fixed; descriptions now lead with the preferred player and the current completed-week PPR ranks.
+- Playoff schedule pages remain the leading seasonal family at 955 clicks, 23,342 impressions and 4.09% CTR. No new duplicate playoff URLs are needed; the existing complete boards and player outlooks continue to refresh.
+- Start/sit earned 18,847 impressions but 0.54% CTR and slid to average position 15.97 in the latest complete week. The proven question-led title remains unchanged. Descriptions now add the exact matchup and only same-week availability, with no stale injury designation allowed into the answer.
+- Team ATS pages earned 6,929 impressions at average position 8.74 but only 0.12% CTR. Their snippet test now shortens the title, leads with the nickname, exact ATS record and completed week, and puts cover rate in the description.
+- Survivor and confidence pages continue to outperform generic prediction pages on CTR. Prediction publication now extends through four future planning weeks, including the fantasy and NFL playoff runway, while every pregame snapshot still excludes target-week results and freezes at kickoff.
+- PostHog reporting for this decision uses human traffic only. Automated Lightpanda checks remain useful operationally but are excluded from acquisition and engagement comparisons.
 
 ## November 27 scale and CTR decision
 

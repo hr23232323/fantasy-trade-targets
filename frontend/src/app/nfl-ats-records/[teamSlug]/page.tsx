@@ -5,7 +5,7 @@ import AnalyticsPageView from "../../components/AnalyticsPageView";
 import BettingDisclosure from "../../components/BettingDisclosure";
 import JsonLd from "../../components/JsonLd";
 import TeamLogo from "../../components/TeamLogo";
-import { bettingTrendsHubPath, opponentName, percent, record, teamBettingTrendsPath, teamTrendAnswer, totalsRecord } from "../../lib/nfl-betting-trends";
+import { bettingTrendsHubPath, latestTrendWeek, opponentName, percent, record, teamBettingTrendsPath, teamTrendAnswer, totalsRecord } from "../../lib/nfl-betting-trends";
 import { formatGameDate, getTeamBySlug, teamRelease, teams } from "../../lib/team-data";
 import type { TeamBettingTrendSummary } from "../../types/Team";
 
@@ -17,8 +17,9 @@ export function generateStaticParams() { return teams.map(({ slug }) => ({ teamS
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const team = getTeamBySlug((await params).teamSlug); if (!team) return {};
   const currentRecord = record(team.bettingTrends.currentSeason.againstSpread);
-  const title = `${team.name} ATS Record ${teamRelease.season}: ${currentRecord} Against the Spread`;
-  const description = `${teamTrendAnswer(team)} See game-by-game spread results, totals and last-10 trends.`;
+  const throughWeek = latestTrendWeek(team, teamRelease.season);
+  const title = `${team.nickname} ATS Record ${teamRelease.season}: ${currentRecord}${throughWeek ? ` Through Week ${throughWeek}` : ""}`;
+  const description = `The ${team.nickname} are ${currentRecord} ATS in ${teamRelease.season}${throughWeek ? ` through Week ${throughWeek}` : ""} (${percent(team.bettingTrends.currentSeason.againstSpread.coverRate)} cover rate). See every result, the last 10 and the over-under record.`;
   return { title, description, alternates: { canonical: teamBettingTrendsPath(team.slug) }, openGraph: { type: "article", title, description } };
 }
 

@@ -5,8 +5,9 @@ const outputUrl = new URL("../data/nfl-prediction-snapshots.json", import.meta.u
 const teamRelease = JSON.parse(await readFile(new URL("../data/team-release.json", import.meta.url), "utf8"));
 const previous = await readExisting();
 const activeWeek = findActiveWeek(teamRelease.teams, teamRelease.capturedAt);
-const previewWeek = Math.min(activeWeek + 1, 18);
-const publishedWeeks = [...new Set([...(previous?.publishedWeeks ?? []), activeWeek, previewWeek])].sort((left, right) => left - right);
+const LOOKAHEAD_WEEKS = 4;
+const planningWeeks = Array.from({ length: LOOKAHEAD_WEEKS + 1 }, (_, offset) => activeWeek + offset).filter((week) => week <= 18);
+const publishedWeeks = [...new Set([...(previous?.publishedWeeks ?? []), ...planningWeeks])].sort((left, right) => left - right);
 const games = { ...(previous?.games ?? {}) };
 
 for (const week of publishedWeeks) {
@@ -45,7 +46,7 @@ const release = {
 
 validate(release, teamRelease.teams);
 await writeFile(outputUrl, `${JSON.stringify(release, null, 2)}\n`);
-console.log(`Published ${release.releaseId}: ${publishedWeeks.length} week(s), ${Object.keys(games).length} game pages, active Week ${activeWeek} plus Week ${previewWeek} preview.`);
+console.log(`Published ${release.releaseId}: ${publishedWeeks.length} week(s), ${Object.keys(games).length} game pages, active Week ${activeWeek} with planning pages through Week ${planningWeeks.at(-1)}.`);
 
 function findActiveWeek(teams, capturedAt) {
   const capturedDate = easternParts(capturedAt).date;
