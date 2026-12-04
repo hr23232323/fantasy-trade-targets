@@ -91,8 +91,10 @@ test("132 comparisons cover reviewed, scoring-covered players", () => {
 });
 
 test("the comparisons that publish stay backed by the current market release", () => {
-  // A floor rather than an exact count: routine churn drops a handful of comparisons, but a
-  // collapsed or renamed market would drop most of them and must still fail the build.
+  // Floors rather than exact counts: the ~200-player redraft board rotates every day, while the
+  // reviewed comparison manifest intentionally changes much less often. Routine fringe-player
+  // churn must not block every fresher weekly feed, but a collapsed/renamed market or a position
+  // disappearing from the published cohort must still fail the release.
   assert.ok(
     publishedComparisons.length >= Math.ceil(manifest.length * 0.65),
     `only ${publishedComparisons.length} of ${manifest.length} comparisons are still market-backed`,
@@ -104,9 +106,20 @@ test("the comparisons that publish stay backed by the current market release", (
     manifest.flatMap(({ leftSlug, rightSlug }) => [leftSlug, rightSlug]),
   );
   assert.ok(
-    publishedComparisonPlayers.size >= Math.ceil(reviewedComparisonPlayers.size * 0.75),
+    publishedComparisonPlayers.size >= Math.ceil(reviewedComparisonPlayers.size * 0.70),
     `only ${publishedComparisonPlayers.size} distinct players remain market-backed`,
   );
+
+  for (const position of ["QB", "RB", "WR", "TE"]) {
+    const reviewedAtPosition = manifest.filter((comparison) => comparison.position === position).length;
+    const publishedAtPosition = publishedComparisons.filter(
+      (comparison) => comparison.position === position,
+    ).length;
+    assert.ok(
+      publishedAtPosition >= Math.ceil(reviewedAtPosition * 0.5),
+      `only ${publishedAtPosition} of ${reviewedAtPosition} ${position} comparisons remain market-backed`,
+    );
+  }
 
   for (const comparison of publishedComparisons) {
     const left = baselinePlayers.get(comparison.leftSlug);
