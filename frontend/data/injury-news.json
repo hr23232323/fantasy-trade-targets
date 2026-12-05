@@ -1,96 +1,96 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04T14:59:55.657Z",
+  "updatedAt": "2026-12-05T14:27:17.287Z",
   "week": 13,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-04T14:59:55.657Z"
+    "publishedAt": "2026-12-05T14:27:17.287Z"
   },
   "updates": [
     {
-      "slug": "james-cook-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Illness",
-      "detail": "James Cook is listed did not participate in practice on the Week 13 team report because of illness. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "malik-nabers-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Heel",
-      "detail": "Malik Nabers is listed did not participate in practice on the Week 13 team report because of a heel injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
       "slug": "parker-washington-wr",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Shoulder",
-      "detail": "Parker Washington is listed did not participate in practice on the Week 13 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Parker Washington is listed out on the Week 13 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     },
     {
       "slug": "bhayshul-tuten-rb",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Ankle",
-      "detail": "Bhayshul Tuten is listed did not participate in practice on the Week 13 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Bhayshul Tuten is listed out on the Week 13 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     },
     {
-      "slug": "mike-evans-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Achilles",
-      "detail": "Mike Evans is listed did not participate in practice on the Week 13 team report because of an achilles injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "slug": "jeremiyah-love-rb",
+      "status": "Out",
+      "injury": "Ankle",
+      "detail": "Jeremiyah Love is listed out on the Week 13 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     },
     {
       "slug": "cam-skattebo-rb",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Calf",
-      "detail": "Cam Skattebo is listed did not participate in practice on the Week 13 team report because of a calf injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Cam Skattebo is listed out on the Week 13 team report because of a calf injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     },
     {
       "slug": "colston-loveland-te",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Knee",
-      "detail": "Colston Loveland is listed did not participate in practice on the Week 13 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Colston Loveland is listed out on the Week 13 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     },
     {
       "slug": "deebo-samuel-wr",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Shoulder",
-      "detail": "Deebo Samuel is listed did not participate in practice on the Week 13 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "denzel-boston-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Quadricep",
-      "detail": "Denzel Boston is listed did not participate in practice on the Week 13 team report because of a quadricep injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "antonio-williams-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Knee",
-      "detail": "Antonio Williams is listed did not participate in practice on the Week 13 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Deebo Samuel is listed out on the Week 13 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     },
     {
       "slug": "brenton-strange-te",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Concussion",
-      "detail": "Brenton Strange is listed did not participate in practice on the Week 13 team report because of concussion. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Brenton Strange is listed out on the Week 13 team report because of concussion. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     },
     {
-      "slug": "pat-freiermuth-te",
-      "status": "Did Not Participate In Practice",
-      "injury": "Illness",
-      "detail": "Pat Freiermuth is listed did not participate in practice on the Week 13 team report because of illness. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "slug": "antonio-williams-wr",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Antonio Williams is listed out on the Week 13 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "dallas-goedert-te",
+      "status": "Out",
+      "injury": "Shoulder",
+      "detail": "Dallas Goedert is listed out on the Week 13 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "carson-beck-qb",
+      "status": "Out",
+      "injury": "Back",
+      "detail": "Carson Beck is listed out on the Week 13 team report because of a back injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "drake-maye-qb",
+      "status": "Out",
+      "injury": "Fibula",
+      "detail": "Drake Maye is listed out on the Week 13 team report because of a fibula injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "kayshon-boutte-wr",
+      "status": "Out",
+      "injury": "Hip",
+      "detail": "Kayshon Boutte is listed out on the Week 13 team report because of a hip injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     }
   ]
 }
