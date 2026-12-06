@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-05T14:27:17.287Z",
+  "updatedAt": "2026-12-06T14:33:03.800Z",
   "week": 13,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-05T14:27:17.287Z"
+    "publishedAt": "2026-12-06T14:33:03.800Z"
   },
   "updates": [
     {
@@ -72,6 +72,13 @@
       "projectionFactor": 0
     },
     {
+      "slug": "jake-ferguson-te",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Jake Ferguson is listed out on the Week 13 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
       "slug": "carson-beck-qb",
       "status": "Out",
       "injury": "Back",
@@ -83,13 +90,6 @@
       "status": "Out",
       "injury": "Fibula",
       "detail": "Drake Maye is listed out on the Week 13 team report because of a fibula injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "kayshon-boutte-wr",
-      "status": "Out",
-      "injury": "Hip",
-      "detail": "Kayshon Boutte is listed out on the Week 13 team report because of a hip injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0
     }
   ]
