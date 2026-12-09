@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T02:28:58.276Z",
+  "updatedAt": "2026-12-09T19:02:51.959Z",
   "week": 13,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-09T02:28:58.276Z"
+    "publishedAt": "2026-12-09T19:02:51.959Z"
   },
   "updates": [
     {
@@ -23,17 +23,17 @@
       "projectionFactor": 0
     },
     {
-      "slug": "cam-skattebo-rb",
-      "status": "Out",
-      "injury": "Calf",
-      "detail": "Cam Skattebo is listed out on the Week 13 team report because of a calf injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
       "slug": "jeremiyah-love-rb",
       "status": "Out",
       "injury": "Ankle",
       "detail": "Jeremiyah Love is listed out on the Week 13 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "cam-skattebo-rb",
+      "status": "Out",
+      "injury": "Calf",
+      "detail": "Cam Skattebo is listed out on the Week 13 team report because of a calf injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0
     },
     {
@@ -72,6 +72,13 @@
       "projectionFactor": 0
     },
     {
+      "slug": "jake-ferguson-te",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Jake Ferguson is listed out on the Week 13 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
       "slug": "carson-beck-qb",
       "status": "Out",
       "injury": "Back",
@@ -83,13 +90,6 @@
       "status": "Out",
       "injury": "Fibula",
       "detail": "Drake Maye is listed out on the Week 13 team report because of a fibula injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "jadarian-price-rb",
-      "status": "Out",
-      "injury": "Knee",
-      "detail": "Jadarian Price is listed out on the Week 13 team report because of a knee injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0
     }
   ]
