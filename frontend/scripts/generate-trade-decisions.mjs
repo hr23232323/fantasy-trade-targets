@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { buildRestOfSeasonRankings } from "../src/app/lib/rest-of-season-model.mjs";
+import { findPlanningWeek } from "../src/app/lib/weekly-publication.mjs";
 
 const TARGET_COUNT = 50;
 const observedDemandPairs = [
@@ -36,9 +37,7 @@ const [publicRelease, nflverse, teamRelease, playerPages, existingComparisons] =
   readJson("../data/trade-decision-comparisons.json"),
 ]);
 
-const activeWeek = Array.from({ length: 18 }, (_, index) => index + 1).find((week) =>
-  Object.values(teamRelease.teams).some((team) => team.schedule.some((game) => game.week === week && game.result === null)),
-) ?? 18;
+const activeWeek = findPlanningWeek(teamRelease.teams, teamRelease.capturedAt);
 const supported = new Set(playerPages.map(({ slug }) => slug));
 const assets = publicRelease.playerMarkets["redraft:1:0"].data.map((player) => ({
   ...player,

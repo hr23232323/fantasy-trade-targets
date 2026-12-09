@@ -22,11 +22,11 @@ const publishedPlayers = new Set(playerPages.map(({ slug }) => slug));
 const redraftPlayers = new Map(publicRelease.playerMarkets["redraft:1:0"].data.map((player) => [player.slug, player]));
 
 test("the scaled ROS comparison cohort is bounded, balanced, and current-release backed", () => {
-  assert.equal(manifest.length, 100);
-  assert.equal(new Set(manifest.map(({ slug }) => slug)).size, 100);
+  assert.equal(manifest.length, 140);
+  assert.equal(new Set(manifest.map(({ slug }) => slug)).size, 140);
   assert.deepEqual(
     Object.fromEntries(["QB", "RB", "WR", "TE"].map((position) => [position, manifest.filter((comparison) => comparison.position === position).length])),
-    { QB: 24, RB: 28, WR: 29, TE: 19 },
+    { QB: 32, RB: 40, WR: 41, TE: 27 },
   );
 
   const pairKeys = new Set();
@@ -68,11 +68,12 @@ test("observed demand and current availability decisions are represented exactly
 });
 
 test("the generator is deterministic and selects close, evidence-led decisions", () => {
-  assert.match(generator, /TARGET_COUNT = 100/);
-  assert.match(generator, /quotas = \{ QB: 24, RB: 28, WR: 29, TE: 19 \}/);
+  assert.match(generator, /TARGET_COUNT = 140/);
+  assert.match(generator, /quotas = \{ QB: 32, RB: 40, WR: 41, TE: 27 \}/);
   assert.match(generator, /availabilitySelectedReason/);
   assert.match(generator, /buildRestOfSeasonRankings/);
   assert.match(generator, /currentSeasonGames > 0/);
+  assert.match(generator, /findPlanningWeek\(teamRelease\.teams, teamRelease\.capturedAt\)/);
   assert.match(generator, /for \(const comparison of existingComparisons\)/);
   assert.match(generator, /if \(!left \|\| !right \|\| left\.position !== right\.position\) return false/);
   assert.match(generator, /meaningful roster or trade decision/);

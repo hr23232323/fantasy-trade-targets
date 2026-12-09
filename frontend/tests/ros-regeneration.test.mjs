@@ -13,6 +13,7 @@ test("weekly ROS publication restores a demand pair when an upstream player retu
       "scripts/generate-rest-of-season-comparisons.mjs",
       "src/app/lib/rest-of-season-model.mjs",
       "src/app/lib/start-sit-model.mjs",
+      "src/app/lib/weekly-publication.mjs",
       "data/public-release.json",
       "data/nflverse-player-release.json",
       "data/team-release.json",
@@ -38,12 +39,12 @@ test("weekly ROS publication restores a demand pair when an upstream player retu
     const outputPath = path.join(root, "data/rest-of-season-comparisons.json");
     const output = await readFile(outputPath, "utf8");
     const comparisons = JSON.parse(output);
-    assert.equal(comparisons.length, 100);
+    assert.equal(comparisons.length, 140);
     assert.equal(comparisons.filter(({ leftSlug, rightSlug }) =>
       [leftSlug, rightSlug].sort().join("|") === "kyler-murray-qb|sam-darnold-qb").length, 1);
     assert.deepEqual(Object.fromEntries(["QB", "RB", "WR", "TE"].map((position) =>
       [position, comparisons.filter((row) => row.position === position).length])),
-    { QB: 24, RB: 28, WR: 29, TE: 19 });
+    { QB: 32, RB: 40, WR: 41, TE: 27 });
     generate();
     assert.equal(await readFile(outputPath, "utf8"), output);
   } finally {

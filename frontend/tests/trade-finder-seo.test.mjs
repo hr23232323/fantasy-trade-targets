@@ -62,6 +62,7 @@ test("weekly regeneration preserves valid URLs and replaces unsupported players"
   assert.match(generator, /for \(const comparison of existingComparisons\)/);
   assert.match(generator, /if \(!left \|\| !right \|\| left\.slug === right\.slug\) return false/);
   assert.match(generator, /currentSeasonGames > 0/);
+  assert.match(generator, /findPlanningWeek\(teamRelease\.teams, teamRelease\.capturedAt\)/);
   assert.match(generator, /overallRank <= 96/);
   assert.doesNotMatch(generator, /Math\.random/);
 });

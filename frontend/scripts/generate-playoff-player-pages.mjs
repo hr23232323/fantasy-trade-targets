@@ -1,6 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 
-const POSITION_TARGETS = { QB: 14, RB: 18, WR: 18, TE: 10 };
+const POSITION_TARGETS = { QB: 20, RB: 30, WR: 32, TE: 18 };
 const [publicRelease, nflverse, teamRelease, playerPages, existingPages] = await Promise.all([
   readJson("../data/public-release.json"),
   readJson("../data/nflverse-player-release.json"),
@@ -16,7 +16,7 @@ const validPlayers = market.filter((player) => {
   const context = nflverse.players[player.slug];
   return Boolean(
     POSITION_TARGETS[player.position] &&
-    player.rank <= 120 &&
+    player.rank <= 160 &&
     player.team &&
     validTeams.has(player.team) &&
     supported.has(player.slug) &&
