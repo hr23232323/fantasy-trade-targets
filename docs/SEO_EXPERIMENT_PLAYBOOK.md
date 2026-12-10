@@ -1,6 +1,6 @@
 # SEO experiment and scale playbook
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 Owner: Fantasy Trade Target
 
 ## The operating rule
@@ -48,6 +48,15 @@ Player comparisons are the control. They already earned page-one impressions and
 - Start/sit earned 6,664 impressions but only 1.32% CTR at average position 10.56. The family remains at its current size while the refreshed weekly cohort accumulates another clean measurement window.
 - A single paid DataForSEO batch confirmed the broader seasonal demand: “fantasy football rest of season rankings” reports 12,100 average monthly searches and 33,100 in November 2025, while “nfl survivor picks” reports 1,300 average monthly searches and 1,600 in December 2025. Search Console performance, not provider volume alone, is the scale gate.
 - PostHog behavior was unavailable during this checkpoint because the connected token could not access the FTT project. No engagement claim or scale decision was inferred from missing behavior data.
+
+## December 9 prediction CTR decision
+
+- The latest complete December 1–7 window earned 497 clicks from 32,720 impressions. Impressions rose 43.5% from the preceding seven days while clicks rose 1.8%, lowering CTR from 2.14% to 1.52%; the next pass therefore prioritizes intent fit on already-ranking pages over another broad URL expansion.
+- NFL game-prediction files were the fastest-growing family: 42 clicks from 8,032 impressions at average position 9.31, up from 26 clicks and 2,357 impressions in the preceding window. Detail queries such as Chargers–Raiders and Giants–Seahawks already reached positions 6–8 without earning proportional clicks.
+- E17 keeps every stable matchup URL and exposes the archived answer in each title: the predicted winner now follows the matchup query, while the description includes model probability, projected score, ATS lean and total lean. The visible H1 carries the same winner so the title, main heading and first answer agree.
+- Start/sit does not receive another title experiment or inventory expansion. Its question-led title previously beat the answer-first test, and the current weekly cohort needs a clean post-rollover measurement window despite strong external demand.
+- Team ATS pages stay unchanged while the December 4 snippet revision accumulates enough final data. A bounded DataForSEO check found only 30 average monthly searches for “NFL over under records,” so no duplicate 32-team totals family is created from the same evidence.
+- The latest scheduled data publication completed successfully on December 9. PostHog remains unavailable to the connected session, so this decision uses Search Console and bounded demand research without making behavioral claims.
 
 ## December 4 scale and CTR decision
 

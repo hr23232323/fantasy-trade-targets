@@ -111,6 +111,9 @@ test("prediction pages answer every intent with AEO structure and consumer copy"
   assert.match(sharedPage, /"@type": "CollectionPage"/);
   assert.match(sharedPage, /"@type": "FAQPage"/);
   assert.match(gamePage, /nfl_game_prediction_viewed/);
+  assert.match(gamePage, /Prediction: \$\{picked\.nickname\} to Win/);
+  assert.match(gamePage, /Projected score: \$\{game\.away\.abbr\}/);
+  assert.match(gamePage, /prediction\{picked \? `: \$\{picked\.nickname\}\.`/);
   assert.match(gamePage, /"@type": "SportsEvent"/);
   assert.match(gamePage, /"@type": "FAQPage"/);
   assert.match(gamePage, /No retroactive pick/);
