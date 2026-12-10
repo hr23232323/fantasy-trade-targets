@@ -179,10 +179,13 @@ jobs:
     name: Deploy the published release
     needs: refresh
     if: always() && needs.refresh.outputs.changed == 'true'
+    permissions:
+      actions: read
+      contents: read
+      id-token: write
     uses: ./.github/workflows/_deploy.yml
     with:
       ref: main
-    secrets: inherit
 
   report:
     name: Report publication failures
