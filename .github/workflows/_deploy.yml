@@ -82,10 +82,13 @@ jobs:
         cache-to: type=gha,mode=max,scope=frontend-production,ignore-error=true
 
     - name: Deploy immutable image to Cloud Run
+      env:
+        FRONTEND_RUNTIME_SA: ${{ vars.FRONTEND_RUNTIME_SA }}
       run: |
         gcloud run deploy frontend \
           --image "${IMAGE}@${{ steps.image.outputs.digest }}" \
           --project fantasy-trade-targets \
+          --service-account "${FRONTEND_RUNTIME_SA:?Set the FRONTEND_RUNTIME_SA repository variable}" \
           --platform managed \
           --region us-central1 \
           --allow-unauthenticated \
