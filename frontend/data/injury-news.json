@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10T09:39:24.890Z",
+  "updatedAt": "2026-12-11T06:41:26.013Z",
   "week": 14,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-10T09:39:24.890Z"
+    "publishedAt": "2026-12-11T06:41:26.013Z"
   },
   "updates": [
     {
@@ -37,17 +37,17 @@
       "projectionFactor": 1
     },
     {
-      "slug": "cam-skattebo-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Calf",
-      "detail": "Cam Skattebo is listed did not participate in practice on the Week 14 team report because of a calf injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
       "slug": "harold-fannin-te",
       "status": "Did Not Participate In Practice",
       "injury": "Groin",
       "detail": "Harold Fannin is listed did not participate in practice on the Week 14 team report because of a groin injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "cam-skattebo-rb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Calf",
+      "detail": "Cam Skattebo is listed did not participate in practice on the Week 14 team report because of a calf injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
