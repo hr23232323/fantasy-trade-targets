@@ -140,6 +140,7 @@ test("prediction pages answer every intent with AEO structure and consumer copy"
   assert.match(confidenceHub, /currentPredictionWeek/);
   assert.match(confidenceHub, /pathOverride=\{PATH\}/);
   assert.match(poolPage, /page_type: pathOverride \? "evergreen" : "weekly"/);
+  assert.match(poolPage, /\$\{pick\.name\} are the top available survivor candidate/);
   assert.match(sharedPage, /effectively coin flips/);
   assert.match(gamePage, /model-to-market|Model vs\. market/i);
   for (const page of [hub, sharedPage, poolPage, gamePage]) assert.doesNotMatch(page, /DataForSEO|Search Console|keyword difficulty|SEO experiment/i);
