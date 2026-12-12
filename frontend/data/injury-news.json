@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T06:41:26.013Z",
+  "updatedAt": "2026-12-12T06:38:48.080Z",
   "week": 14,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-11T06:41:26.013Z"
+    "publishedAt": "2026-12-12T06:38:48.080Z"
   },
   "updates": [
     {
@@ -30,27 +30,6 @@
       "projectionFactor": 1
     },
     {
-      "slug": "kyren-williams-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Toe",
-      "detail": "Kyren Williams is listed did not participate in practice on the Week 14 team report because of a toe injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "harold-fannin-te",
-      "status": "Did Not Participate In Practice",
-      "injury": "Groin",
-      "detail": "Harold Fannin is listed did not participate in practice on the Week 14 team report because of a groin injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "cam-skattebo-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Calf",
-      "detail": "Cam Skattebo is listed did not participate in practice on the Week 14 team report because of a calf injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
       "slug": "quinshon-judkins-rb",
       "status": "Did Not Participate In Practice",
       "injury": "Concussion",
@@ -72,10 +51,10 @@
       "projectionFactor": 1
     },
     {
-      "slug": "deebo-samuel-wr",
+      "slug": "kyle-pitts-te",
       "status": "Did Not Participate In Practice",
-      "injury": "Shoulder",
-      "detail": "Deebo Samuel is listed did not participate in practice on the Week 14 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "injury": "Foot",
+      "detail": "Kyle Pitts is listed did not participate in practice on the Week 14 team report because of a foot injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
@@ -90,6 +69,27 @@
       "status": "Did Not Participate In Practice",
       "injury": "Shoulder",
       "detail": "Dallas Goedert is listed did not participate in practice on the Week 14 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "kayshon-boutte-wr",
+      "status": "Did Not Participate In Practice",
+      "injury": "Hip",
+      "detail": "Kayshon Boutte is listed did not participate in practice on the Week 14 team report because of a hip injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "tyler-shough-qb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Shoulder",
+      "detail": "Tyler Shough is listed did not participate in practice on the Week 14 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "brock-bowers-te",
+      "status": "Limited practice",
+      "injury": "Ankle",
+      "detail": "Brock Bowers is listed limited practice on the Week 14 team report because of an ankle injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     }
   ]
