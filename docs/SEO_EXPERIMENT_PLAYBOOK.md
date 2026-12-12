@@ -1,6 +1,6 @@
 # SEO experiment and scale playbook
 
-Last updated: 2026-12-09
+Last updated: 2026-12-12
 Owner: Fantasy Trade Target
 
 ## The operating rule
@@ -34,7 +34,7 @@ Player comparisons are the control. They already earned page-one impressions and
 | E16: ROS player comparisons | “Player A or Player B rest of season?” | One hub plus 140 curated same-position decisions | `rest_of_season_comparisons_viewed` plus `rest_of_season_comparison_viewed` | Proven; the latest final 28-day window produced 831 clicks from 27,975 impressions at 2.97% CTR and average position 6.84, so the cohort expanded by 40 close current decisions |
 | E22: redraft trade finder | “Should I trade Player A for Player B?” | One finder plus 50 reviewed one-for-one decisions | `trade_finder_viewed`, `trade_finder_submitted` and `trade_decision_viewed` | Expanded after the first six detail pages earned impressions at average position 6.3; new pairs preserve the original URLs and prioritize observed search demand |
 | E17: NFL picks and predictions | “NFL Week N picks / predictions / ATS / over-under” | One hub, three weekly boards and one file per game | `nfl_prediction_hub_viewed`, `nfl_prediction_week_viewed`, `nfl_ats_picks_viewed`, `nfl_totals_picks_viewed`, `nfl_game_prediction_viewed` | Licensed nflverse lines plus a frozen-at-kickoff FTT model; archives remain stable and current refreshes publish a four-week planning runway |
-| E18: NFL pool and score decisions | “NFL score predictions / straight-up / survivor / confidence pool picks” | Four distinct weekly boards, a four-week planning runway, and one evergreen current-week confidence page | `nfl_score_predictions_viewed`, `nfl_straight_up_picks_viewed`, `nfl_survivor_picks_viewed`, `nfl_confidence_pool_picks_viewed` | Weekly archives continue automatically; survivor and confidence snippets expose the current top pick while the stable “this week” destination avoids duplicate evidence |
+| E18: NFL pool and score decisions | “NFL score predictions / straight-up / survivor / confidence pool picks” | Four distinct weekly boards, a four-week planning runway, and evergreen current-week survivor and confidence pages | `nfl_score_predictions_viewed`, `nfl_straight_up_picks_viewed`, `nfl_survivor_picks_viewed`, `nfl_confidence_pool_picks_viewed` | Weekly archives continue automatically; survivor and confidence snippets expose the current top pick while stable “this week” destinations avoid duplicate evidence |
 | E19: NFL betting utilities and team trends | “odds calculator / NFL score predictor / NFL ATS records” | Two evergreen tools, one ATS hub and 32 team trend files | `odds_calculator_viewed`, `nfl_score_predictor_viewed`, `nfl_ats_records_viewed`, `nfl_team_betting_trends_viewed` | 35-page cohort uses deterministic odds math and completed-game nflverse records; team pages refresh after results publish |
 | E20: betting calculator suite | “parlay / no-vig / hedge / Kelly calculator” | One collection hub plus four distinct interactive tools | `betting_calculators_viewed`, `parlay_calculator_viewed`, `no_vig_calculator_viewed`, `hedge_calculator_viewed`, `kelly_calculator_viewed` | Five-page utility cohort uses only deterministic user-entered math; no live odds, accounts, wagers or affiliate flow |
 | E21: combination and line calculators | “round robin / arbitrage / teaser calculator” | Three distinct interactive tools plus implied-probability depth on the existing odds URL | `round_robin_calculator_viewed`, `arbitrage_calculator_viewed`, `teaser_calculator_viewed` | Three-page expansion uses user-entered prices only; implied-probability demand strengthens the canonical odds calculator instead of creating a duplicate URL |
@@ -57,6 +57,15 @@ Player comparisons are the control. They already earned page-one impressions and
 - Start/sit does not receive another title experiment or inventory expansion. Its question-led title previously beat the answer-first test, and the current weekly cohort needs a clean post-rollover measurement window despite strong external demand.
 - Team ATS pages stay unchanged while the December 4 snippet revision accumulates enough final data. A bounded DataForSEO check found only 30 average monthly searches for “NFL over under records,” so no duplicate 32-team totals family is created from the same evidence.
 - The latest scheduled data publication completed successfully on December 9. PostHog remains unavailable to the connected session, so this decision uses Search Console and bounded demand research without making behavioral claims.
+
+## December 12 survivor destination decision
+
+- The latest three scheduled refreshes completed successfully. The December 12 releases are current across market, team, prediction and nflverse data, so no data-pipeline repair was required.
+- In the final December 4–10 window, survivor pages earned 63 clicks from 1,507 impressions at 4.18% CTR. That is the strongest current CTR among the major weekly decision families and enough evidence to give “this week” intent a stable destination.
+- E18 adds `/nfl-survivor-picks` as an evergreen current-week board while preserving every `/week-N` archive. The stable page automatically advances with the prediction release, exposes the current top pick in its snippet, and receives the primary internal link from the prediction hub.
+- Prediction detail pages earned 11,655 impressions in the same window, but their answer-first title revision only launched on December 10. No second snippet change or broad URL expansion is made before that test has a clean measurement window.
+- Sitewide impressions rose 22% week over week while clicks fell 26.6%, from 552 to 405. This release therefore concentrates authority on a proven high-CTR intent rather than adding a speculative batch.
+- PostHog remains unavailable because the connected MCP requires reauthentication. No engagement or conversion claim is inferred from the missing behavioral data.
 
 ## December 4 scale and CTR decision
 

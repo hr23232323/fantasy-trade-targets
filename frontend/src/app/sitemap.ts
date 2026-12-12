@@ -19,7 +19,7 @@ import { tradeDecisionComparisons, tradeFinderPath } from "./lib/trade-decisions
 import { weeklySleeperPositions } from "./lib/weekly-sleepers";
 import { playoffPositionConfigs, playoffSchedulePath } from "./lib/playoff-schedule";
 import { playoffPlayerPages, playoffPlayerPath } from "./lib/playoff-player-pages";
-import { allPredictionGameParams, atsWeekPath, confidenceHubPath, confidenceWeekPath, predictionGamePath, predictionHubPath, predictionUpdatedAt, predictionWeekPath, publishedPredictionWeeks, scorePredictionsWeekPath, straightUpWeekPath, survivorWeekPath, totalsWeekPath } from "./lib/nfl-predictions";
+import { allPredictionGameParams, atsWeekPath, confidenceHubPath, confidenceWeekPath, predictionGamePath, predictionHubPath, predictionUpdatedAt, predictionWeekPath, publishedPredictionWeeks, scorePredictionsWeekPath, straightUpWeekPath, survivorHubPath, survivorWeekPath, totalsWeekPath } from "./lib/nfl-predictions";
 import { bettingTrendsHubPath, teamBettingTrendsPath } from "./lib/nfl-betting-trends";
 
 const BASE_URL = "https://fantasytradetarget.com";
@@ -57,6 +57,7 @@ const staticRoutes = [
   "/market",
   "/nfl-picks-predictions",
   "/nfl-confidence-pool-picks",
+  "/nfl-survivor-picks",
   "/nfl-score-predictor",
   "/parlay-calculator",
   "/round-robin-calculator",
@@ -109,6 +110,7 @@ const nflverseDrivenRoutes = new Set([
 const predictionDrivenRoutes = new Set([
   predictionHubPath(),
   confidenceHubPath(),
+  survivorHubPath(),
   "/nfl-score-predictor",
 ]);
 

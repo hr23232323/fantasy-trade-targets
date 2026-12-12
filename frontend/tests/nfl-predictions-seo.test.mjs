@@ -4,7 +4,7 @@ import test from "node:test";
 import { americanOddsProbability, buildWeekPredictions, fairMarketProbability, MODEL_VERSION } from "../src/app/lib/nfl-prediction-model.mjs";
 
 const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
-const [teams, release, generator, hub, weekPage, gamePage, sharedPage, poolPage, straightRoute, scoreRoute, survivorRoute, confidenceRoute, confidenceHub, library, disclosure, sitemap, indexNow, header, footer, methodology, sources, workflow, playbook] = await Promise.all([
+const [teams, release, generator, hub, weekPage, gamePage, sharedPage, poolPage, straightRoute, scoreRoute, survivorRoute, survivorHub, confidenceRoute, confidenceHub, library, disclosure, sitemap, indexNow, header, footer, methodology, sources, workflow, playbook] = await Promise.all([
   read("../data/team-release.json").then(JSON.parse),
   read("../data/nfl-prediction-snapshots.json").then(JSON.parse),
   read("../scripts/generate-nfl-predictions.mjs"),
@@ -16,6 +16,7 @@ const [teams, release, generator, hub, weekPage, gamePage, sharedPage, poolPage,
   read("../src/app/nfl-straight-up-picks/[weekSlug]/page.tsx"),
   read("../src/app/nfl-score-predictions/[weekSlug]/page.tsx"),
   read("../src/app/nfl-survivor-picks/[weekSlug]/page.tsx"),
+  read("../src/app/nfl-survivor-picks/page.tsx"),
   read("../src/app/nfl-confidence-pool-picks/[weekSlug]/page.tsx"),
   read("../src/app/nfl-confidence-pool-picks/page.tsx"),
   read("../src/app/lib/nfl-predictions.ts"),
@@ -45,7 +46,7 @@ test("the betting decision family retains archives and publishes a four-week pla
   assert.deepEqual(teams.predictionModel.validation, { season: 2025, weeks: "5-18", games: 208, straightUp: { correct: 125, graded: 208, accuracy: 0.601 }, againstSpread: { wins: 81, losses: 82, pushes: 1, passes: 44, winRate: 0.497 }, totals: { wins: 81, losses: 80, pushes: 0, passes: 47, winRate: 0.503 }, scoreMae: 7.63 });
   assert.match(playbook, /E17: NFL picks and predictions/);
   assert.match(playbook, /E18: NFL pool and score decisions/);
-  assert.match(playbook, /evergreen current-week confidence page/);
+  assert.match(playbook, /evergreen current-week survivor and confidence pages/);
 });
 
 test("every prediction uses validated market fields and bounded model outputs", () => {
@@ -131,6 +132,10 @@ test("prediction pages answer every intent with AEO structure and consumer copy"
   assert.match(survivorRoute, /topMoneylinePick/);
   assert.match(confidenceRoute, /topMoneylinePick/);
   assert.match(library, /export function topMoneylinePick/);
+  assert.match(survivorHub, /Survivor Picks This Week/);
+  assert.match(survivorHub, /currentPredictionWeek/);
+  assert.match(survivorHub, /topMoneylinePick/);
+  assert.match(survivorHub, /pathOverride=\{PATH\}/);
   assert.match(confidenceHub, /Confidence Pool Picks This Week/);
   assert.match(confidenceHub, /currentPredictionWeek/);
   assert.match(confidenceHub, /pathOverride=\{PATH\}/);
@@ -162,7 +167,9 @@ test("the new family is crawlable, linked, tracked and refreshed", () => {
   }
   assert.match(indexNow, /predictionRelease\.games/);
   for (const family of ["nfl-straight-up-picks", "nfl-score-predictions", "nfl-survivor-picks", "nfl-confidence-pool-picks"]) assert.ok(indexNow.includes(family));
+  assert.ok(sitemap.includes('"/nfl-survivor-picks"'));
   assert.ok(sitemap.includes('"/nfl-confidence-pool-picks"'));
+  assert.match(hub, /survivorHubPath/);
   assert.match(hub, /confidenceHubPath/);
   assert.match(library, /allPredictionGameParams/);
   assert.match(workflow, /npm run data:predictions/);
