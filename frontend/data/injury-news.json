@@ -1,13 +1,20 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T05:18:46.666Z",
+  "updatedAt": "2026-12-13T20:01:11.468Z",
   "week": 14,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-13T05:18:46.666Z"
+    "publishedAt": "2026-12-13T20:01:11.468Z"
   },
   "updates": [
+    {
+      "slug": "parker-washington-wr",
+      "status": "Out",
+      "injury": "Shoulder",
+      "detail": "Parker Washington is listed out on the Week 14 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
     {
       "slug": "quinshon-judkins-rb",
       "status": "Out",
@@ -83,13 +90,6 @@
       "status": "Questionable",
       "injury": "Knee",
       "detail": "D'Andre Swift is listed questionable on the Week 14 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
-    },
-    {
-      "slug": "josh-jacobs-rb",
-      "status": "Questionable",
-      "injury": "Finger",
-      "detail": "Josh Jacobs is listed questionable on the Week 14 team report because of a finger injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0.88
     }
   ]
