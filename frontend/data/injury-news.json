@@ -1,13 +1,41 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T06:38:48.080Z",
+  "updatedAt": "2026-12-13T05:18:46.666Z",
   "week": 14,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-12T06:38:48.080Z"
+    "publishedAt": "2026-12-13T05:18:46.666Z"
   },
   "updates": [
+    {
+      "slug": "quinshon-judkins-rb",
+      "status": "Out",
+      "injury": "Concussion",
+      "detail": "Quinshon Judkins is listed out on the Week 14 team report because of concussion. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "colston-loveland-te",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Colston Loveland is listed out on the Week 14 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "antonio-williams-wr",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Antonio Williams is listed out on the Week 14 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "dallas-goedert-te",
+      "status": "Out",
+      "injury": "Shoulder",
+      "detail": "Dallas Goedert is listed out on the Week 14 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
     {
       "slug": "drake-maye-qb",
       "status": "Out",
@@ -16,81 +44,53 @@
       "projectionFactor": 0
     },
     {
-      "slug": "jahmyr-gibbs-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Ankle",
-      "detail": "Jahmyr Gibbs is listed did not participate in practice on the Week 14 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "mike-evans-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Achilles",
-      "detail": "Mike Evans is listed did not participate in practice on the Week 14 team report because of an achilles injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "quinshon-judkins-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Concussion",
-      "detail": "Quinshon Judkins is listed did not participate in practice on the Week 14 team report because of concussion. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "ollie-gordon-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Ankle",
-      "detail": "Ollie Gordon is listed did not participate in practice on the Week 14 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "colston-loveland-te",
-      "status": "Did Not Participate In Practice",
-      "injury": "Knee",
-      "detail": "Colston Loveland is listed did not participate in practice on the Week 14 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "kyle-pitts-te",
-      "status": "Did Not Participate In Practice",
-      "injury": "Foot",
-      "detail": "Kyle Pitts is listed did not participate in practice on the Week 14 team report because of a foot injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "antonio-williams-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Knee",
-      "detail": "Antonio Williams is listed did not participate in practice on the Week 14 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "dallas-goedert-te",
-      "status": "Did Not Participate In Practice",
-      "injury": "Shoulder",
-      "detail": "Dallas Goedert is listed did not participate in practice on the Week 14 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
       "slug": "kayshon-boutte-wr",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Hip",
-      "detail": "Kayshon Boutte is listed did not participate in practice on the Week 14 team report because of a hip injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Kayshon Boutte is listed out on the Week 14 team report because of a hip injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     },
     {
       "slug": "tyler-shough-qb",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Shoulder",
-      "detail": "Tyler Shough is listed did not participate in practice on the Week 14 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Tyler Shough is listed out on the Week 14 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "ollie-gordon-rb",
+      "status": "Doubtful",
+      "injury": "Ankle",
+      "detail": "Ollie Gordon is listed doubtful on the Week 14 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.35
+    },
+    {
+      "slug": "jahmyr-gibbs-rb",
+      "status": "Questionable",
+      "injury": "Ankle",
+      "detail": "Jahmyr Gibbs is listed questionable on the Week 14 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
     },
     {
       "slug": "brock-bowers-te",
-      "status": "Limited practice",
+      "status": "Questionable",
       "injury": "Ankle",
-      "detail": "Brock Bowers is listed limited practice on the Week 14 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "detail": "Brock Bowers is listed questionable on the Week 14 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
+    },
+    {
+      "slug": "dandre-swift-rb",
+      "status": "Questionable",
+      "injury": "Knee",
+      "detail": "D'Andre Swift is listed questionable on the Week 14 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
+    },
+    {
+      "slug": "josh-jacobs-rb",
+      "status": "Questionable",
+      "injury": "Finger",
+      "detail": "Josh Jacobs is listed questionable on the Week 14 team report because of a finger injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
     }
   ]
 }
