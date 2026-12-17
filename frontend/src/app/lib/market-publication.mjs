@@ -61,6 +61,13 @@ export function normalizePlayerMarketPayload(payload) {
   };
 }
 
+export function isSupportedRookiePickYear(year, capturedAt) {
+  // Keep historical 2026 observations and allow the feed's three-year lookahead
+  // to roll with the validated release date, not the deploy or replay date.
+  return typeof year === "string" && /^\d{4}$/.test(year) &&
+    Number(year) >= 2026 && Number(year) <= capturedAt.getUTCFullYear() + 3;
+}
+
 export function canonicalizePlayerMarketSlugs(
   payload,
   stableSlugBySleeperId,

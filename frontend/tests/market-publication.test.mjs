@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   canonicalizePlayerMarketSlugs,
+  isSupportedRookiePickYear,
   normalizePlayerMarketPayload,
 } from "../src/app/lib/market-publication.mjs";
 
@@ -61,6 +62,18 @@ test("market publication keeps stable FTT URLs when an upstream slug changes", (
     ),
     /duplicate slug stable/,
   );
+});
+
+test("rookie pick publication accepts a new draft class within the release's lookahead", () => {
+  const capturedAt = new Date("2026-12-16T21:48:44Z");
+  assert.deepEqual(
+    ["2025", "2026", "2027", "2028", "2029", "2030", "2029-extra", 2029].map(
+      (year) => isSupportedRookiePickYear(year, capturedAt),
+    ),
+    [false, true, true, true, true, false, false, false],
+  );
+  assert.equal(isSupportedRookiePickYear("2030", new Date("2027-01-01T00:00:00Z")), true);
+  assert.equal(isSupportedRookiePickYear("2029", new Date("invalid")), false);
 });
 
 function player(slug, position, team, composite) {

@@ -21,6 +21,7 @@ import {
   canonicalizePlayerMarketSlugs,
   MARKET_NFL_TEAMS,
   MARKET_PLAYER_POSITIONS,
+  isSupportedRookiePickYear,
   normalizePlayerMarketPayload,
 } from "../src/app/lib/market-publication.mjs";
 import {
@@ -815,7 +816,7 @@ function validateRelease({
         typeof pick.name !== "string" || !pick.name ||
         pick.position !== "PICK" ||
         !Number.isFinite(pick.composite) || pick.composite < 0 || pick.composite > 1000 ||
-        !/^(2026|2027|2028)$/.test(pick.year) ||
+        !isSupportedRookiePickYear(pick.year, capturedAt) ||
         ![1, 2, 3, 4].includes(pick.round) ||
         !Number.isInteger(pick.slot) || pick.slot < 1 || pick.slot > supportedTeamCount
       )
