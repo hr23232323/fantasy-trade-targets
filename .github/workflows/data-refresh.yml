@@ -50,7 +50,10 @@ jobs:
         SCORING_PROFILE_BATCH_SIZE: 200
         SCORING_PROFILE_CONCURRENCY: 8
         TRADYR_REQUEST_TIMEOUT_MS: 45000
-      run: npm run data:refresh
+      run: |
+        npm run data:refresh
+        # Check market-dependent routes before weekly generators consume it.
+        node --test tests/player-comparisons-seo.test.mjs
 
     - name: Restore the last validated market release after a failed refresh
       if: steps.market_refresh.outcome == 'failure'

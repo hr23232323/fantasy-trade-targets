@@ -52,6 +52,7 @@ test("scheduled data publication owns refreshes and deploys changed releases", (
 
 test("a failed market refresh preserves prior markets without blocking the weekly lineup", () => {
   const step = (name) => dataWorkflow.split("    - id: " + name + "\n")[1].split("\n    - ")[0];
+  assert.match(step("market_refresh"), /npm run data:refresh[\s\S]*node --test tests\/player-comparisons-seo\.test\.mjs/);
   assert.match(dataWorkflow, /if: steps\.market_refresh\.outcome == 'failure'[\s\S]+?git restore --source=HEAD -- frontend\/data\/public-release\.json/);
   for (const name of ["injury_refresh", "start_sit_refresh"]) {
     assert.doesNotMatch(step(name), /steps\.market_refresh\.outcome/);
