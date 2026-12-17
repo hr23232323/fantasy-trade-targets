@@ -52,6 +52,12 @@ jobs:
         TRADYR_REQUEST_TIMEOUT_MS: 45000
       run: npm run data:refresh
 
+    - name: Restore the last validated market release after a failed refresh
+      if: steps.market_refresh.outcome == 'failure'
+      run: |
+        git restore --source=HEAD -- frontend/data/public-release.json frontend/data/rookie-pick-history.json data/player-snapshot-history.json data/snapshots
+        git clean -fd -- data/snapshots
+
     - id: team_refresh
       name: Refresh NFL team and schedule data
       working-directory: frontend
@@ -73,8 +79,8 @@ jobs:
 
     - id: injury_refresh
       name: Refresh current-week injury highlights
+      # The current player reports can use the last validated market for ordering.
       if: >-
-        steps.market_refresh.outcome == 'success' &&
         steps.team_refresh.outcome == 'success' &&
         steps.nflverse_refresh.outcome == 'success'
       working-directory: frontend
@@ -84,7 +90,6 @@ jobs:
     - id: start_sit_refresh
       name: Refresh current-week start/sit comparison cohort
       if: >-
-        steps.market_refresh.outcome == 'success' &&
         steps.team_refresh.outcome == 'success' &&
         steps.nflverse_refresh.outcome == 'success' &&
         steps.injury_refresh.outcome == 'success'

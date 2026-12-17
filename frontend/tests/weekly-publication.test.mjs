@@ -10,14 +10,21 @@ import {
 const release = JSON.parse(await readFile(new URL("../data/team-release.json", import.meta.url), "utf8"));
 
 function planningFixture({ incompleteWeek = 12 } = {}) {
+  const weeklyKickoffs = {
+    12: { date: "2026-11-30", time: "20:15", weekday: "Monday" },
+    13: { date: "2026-12-07", time: "20:15", weekday: "Monday" },
+    14: { date: "2026-12-13", time: "13:00", weekday: "Sunday" },
+  };
   const schedule = Array.from({ length: 18 }, (_, index) => {
     const week = index + 1;
     return {
       gameId: `fixture_${week}`,
       week,
-      date: week === 12 ? "2026-11-30" : `2026-12-${String(Math.min(week, 28)).padStart(2, "0")}`,
-      time: week === 12 ? "20:15" : "13:00",
-      weekday: week === 12 ? "Monday" : "Sunday",
+      ...(weeklyKickoffs[week] ?? {
+        date: `2026-12-${String(week).padStart(2, "0")}`,
+        time: "13:00",
+        weekday: "Sunday",
+      }),
       result: week < incompleteWeek ? "W" : null,
     };
   });
@@ -32,7 +39,9 @@ test("planning content advances Monday morning even while the final game is stil
 });
 
 test("planning rollover catches up across more than one stale result week", () => {
-  assert.equal(findPlanningWeek(release.teams, "2026-12-08T14:00:00Z"), 14);
+  const teams = planningFixture();
+  assert.equal(findFirstIncompleteWeek(teams), 12);
+  assert.equal(findPlanningWeek(teams, "2026-12-08T14:00:00Z"), 14);
 });
 
 test("published planning weeks preserve archives through the active week", () => {

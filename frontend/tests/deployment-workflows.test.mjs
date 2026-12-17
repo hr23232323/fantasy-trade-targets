@@ -50,6 +50,21 @@ test("scheduled data publication owns refreshes and deploys changed releases", (
   assert.match(dataWorkflow, /exit 1/);
 });
 
+test("a failed market refresh preserves prior markets without blocking the weekly lineup", () => {
+  const step = (name) => dataWorkflow.split("    - id: " + name + "\n")[1].split("\n    - ")[0];
+  assert.match(dataWorkflow, /if: steps\.market_refresh\.outcome == 'failure'[\s\S]+?git restore --source=HEAD -- frontend\/data\/public-release\.json/);
+  for (const name of ["injury_refresh", "start_sit_refresh"]) {
+    assert.doesNotMatch(step(name), /steps\.market_refresh\.outcome/);
+    assert.match(step(name), /steps\.team_refresh\.outcome == 'success'/);
+    assert.match(step(name), /steps\.nflverse_refresh\.outcome == 'success'/);
+  }
+  assert.match(step("start_sit_refresh"), /steps\.injury_refresh\.outcome == 'success'/);
+  for (const name of ["ros_comparisons_refresh", "trade_decisions_refresh", "playoff_players_refresh"]) {
+    assert.match(step(name), /steps\.market_refresh\.outcome == 'success'/);
+  }
+  assert.match(dataWorkflow, /needs\.refresh\.outputs\.market_outcome != 'success'/);
+});
+
 test("production builds use remote layers and a bounded Docker context", () => {
   assert.match(deployWorkflow, /docker\/build-push-action@v7/);
   assert.match(deployWorkflow, /cache-from: type=gha/);
