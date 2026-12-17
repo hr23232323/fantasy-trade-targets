@@ -1,13 +1,69 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T01:58:34.341Z",
+  "updatedAt": "2026-12-17T11:46:26.502Z",
   "week": 15,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-17T01:58:34.341Z"
+    "publishedAt": "2026-12-17T11:46:26.502Z"
   },
   "updates": [
+    {
+      "slug": "mike-evans-wr",
+      "status": "Questionable",
+      "injury": "Achilles",
+      "detail": "Mike Evans is listed questionable on the Week 15 team report because of an achilles injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
+    },
+    {
+      "slug": "deebo-samuel-wr",
+      "status": "Questionable",
+      "injury": "Shoulder",
+      "detail": "Deebo Samuel is listed questionable on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
+    },
+    {
+      "slug": "tre-harris-wr",
+      "status": "Questionable",
+      "injury": "Back",
+      "detail": "Tre' Harris is listed questionable on the Week 15 team report because of a back injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
+    },
+    {
+      "slug": "bucky-irving-rb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Ankle",
+      "detail": "Bucky Irving is listed did not participate in practice on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "tony-pollard-rb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Ankle",
+      "detail": "Tony Pollard is listed did not participate in practice on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "trevor-lawrence-qb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Concussion",
+      "detail": "Trevor Lawrence is listed did not participate in practice on the Week 15 team report because of concussion. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "tj-hockenson-te",
+      "status": "Did Not Participate In Practice",
+      "injury": "Chest",
+      "detail": "T.J. Hockenson is listed did not participate in practice on the Week 15 team report because of a chest injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "quinshon-judkins-rb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Concussion",
+      "detail": "Quinshon Judkins is listed did not participate in practice on the Week 15 team report because of concussion. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
     {
       "slug": "colston-loveland-te",
       "status": "Did Not Participate In Practice",
@@ -16,45 +72,24 @@
       "projectionFactor": 1
     },
     {
-      "slug": "rashid-shaheed-wr",
+      "slug": "ollie-gordon-rb",
       "status": "Did Not Participate In Practice",
       "injury": "Ankle",
-      "detail": "Rashid Shaheed is listed did not participate in practice on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "detail": "Ollie Gordon is listed did not participate in practice on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
-      "slug": "mike-evans-wr",
-      "status": "Limited practice",
-      "injury": "Achilles",
-      "detail": "Mike Evans is listed limited practice on the Week 15 team report because of an achilles injury. Check the official inactive list before kickoff.",
+      "slug": "denzel-boston-wr",
+      "status": "Did Not Participate In Practice",
+      "injury": "Concussion",
+      "detail": "Denzel Boston is listed did not participate in practice on the Week 15 team report because of concussion. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
-      "slug": "deebo-samuel-wr",
-      "status": "Limited practice",
-      "injury": "Shoulder",
-      "detail": "Deebo Samuel is listed limited practice on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "dallas-goedert-te",
-      "status": "Limited practice",
-      "injury": "Shoulder",
-      "detail": "Dallas Goedert is listed limited practice on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "mac-jones-qb",
-      "status": "Limited practice",
-      "injury": "Ankle",
-      "detail": "Mac Jones is listed limited practice on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "tre-harris-wr",
-      "status": "Limited practice",
-      "injury": "Back",
-      "detail": "Tre' Harris is listed limited practice on the Week 15 team report because of a back injury. Check the official inactive list before kickoff.",
+      "slug": "rachaad-white-rb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Illness",
+      "detail": "Rachaad White is listed did not participate in practice on the Week 15 team report because of illness. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     }
   ]
