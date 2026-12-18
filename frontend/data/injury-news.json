@@ -1,13 +1,34 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T11:46:26.502Z",
+  "updatedAt": "2026-12-18T11:23:18.397Z",
   "week": 15,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-17T11:46:26.502Z"
+    "publishedAt": "2026-12-18T11:23:18.397Z"
   },
   "updates": [
+    {
+      "slug": "colston-loveland-te",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Colston Loveland is listed out on the Week 15 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "dallas-goedert-te",
+      "status": "Out",
+      "injury": "Shoulder",
+      "detail": "Dallas Goedert is listed out on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "zach-charbonnet-rb",
+      "status": "Questionable",
+      "injury": "Knee",
+      "detail": "Zach Charbonnet is listed questionable on the Week 15 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
+    },
     {
       "slug": "mike-evans-wr",
       "status": "Questionable",
@@ -37,10 +58,10 @@
       "projectionFactor": 1
     },
     {
-      "slug": "tony-pollard-rb",
+      "slug": "josh-jacobs-rb",
       "status": "Did Not Participate In Practice",
-      "injury": "Ankle",
-      "detail": "Tony Pollard is listed did not participate in practice on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "injury": "Finger",
+      "detail": "Josh Jacobs is listed did not participate in practice on the Week 15 team report because of a finger injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
@@ -51,31 +72,10 @@
       "projectionFactor": 1
     },
     {
-      "slug": "tj-hockenson-te",
-      "status": "Did Not Participate In Practice",
-      "injury": "Chest",
-      "detail": "T.J. Hockenson is listed did not participate in practice on the Week 15 team report because of a chest injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
       "slug": "quinshon-judkins-rb",
       "status": "Did Not Participate In Practice",
       "injury": "Concussion",
       "detail": "Quinshon Judkins is listed did not participate in practice on the Week 15 team report because of concussion. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "colston-loveland-te",
-      "status": "Did Not Participate In Practice",
-      "injury": "Knee",
-      "detail": "Colston Loveland is listed did not participate in practice on the Week 15 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "ollie-gordon-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Ankle",
-      "detail": "Ollie Gordon is listed did not participate in practice on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
@@ -86,10 +86,10 @@
       "projectionFactor": 1
     },
     {
-      "slug": "rachaad-white-rb",
+      "slug": "antonio-williams-wr",
       "status": "Did Not Participate In Practice",
-      "injury": "Illness",
-      "detail": "Rachaad White is listed did not participate in practice on the Week 15 team report because of illness. Check the official inactive list before kickoff.",
+      "injury": "Knee",
+      "detail": "Antonio Williams is listed did not participate in practice on the Week 15 team report because of a knee injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     }
   ]
