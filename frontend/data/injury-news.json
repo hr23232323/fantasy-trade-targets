@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T10:51:40.363Z",
+  "updatedAt": "2026-12-20T10:55:38.897Z",
   "week": 15,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-19T10:51:40.363Z"
+    "publishedAt": "2026-12-20T10:55:38.897Z"
   },
   "updates": [
     {
@@ -41,6 +41,13 @@
       "status": "Out",
       "injury": "Shoulder",
       "detail": "Dallas Goedert is listed out on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "drake-maye-qb",
+      "status": "Out",
+      "injury": "Fibula",
+      "detail": "Drake Maye is listed out on the Week 15 team report because of a fibula injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0
     },
     {
@@ -83,13 +90,6 @@
       "status": "Questionable",
       "injury": "Ankle",
       "detail": "Ollie Gordon is listed questionable on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
-    },
-    {
-      "slug": "deebo-samuel-wr",
-      "status": "Questionable",
-      "injury": "Shoulder",
-      "detail": "Deebo Samuel is listed questionable on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0.88
     }
   ]
