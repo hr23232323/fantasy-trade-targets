@@ -119,7 +119,8 @@ test("start/sit pages answer the query, grade results, and stay connected", () =
   assert.match(hub, /Who should I/);
   assert.match(hub, /Standard · Half PPR · PPR/);
   assert.match(hub, /leftUnavailable - rightUnavailable \|\| left\.decision\.winner\.gap - right\.decision\.winner\.gap/);
-  assert.match(detail, /Start lean/);
+  assert.match(detail, /StartSitVerdict/);
+  assert.match(detail, /Higher projection/);
   assert.match(detail, /ProjectionCard/);
   assert.match(detail, /Floor/);
   assert.match(detail, /Projection/);
@@ -144,17 +145,18 @@ test("start/sit pages answer the query, grade results, and stay connected", () =
   assert.match(library, /startSitPlayerOptions/);
   assert.match(library, /comparisonPosition/);
   assert.match(library, /getRelatedStartSitComparisons/);
-  assert.match(detail, /More Week \{activeStartSitWeek\} decisions/);
+  assert.match(detail, /More Week \{activeStartSitWeek\} comparisons/);
   assert.match(detail, /Math\.min\(decision\.left\.projection\.median, decision\.right\.projection\.median\) > 0/);
   assert.match(sitemap, /startSitComparisons/);
   assert.match(indexNow, /startSitComparisons/);
   assert.match(playbook, /start\/sit/i);
 });
 
-test("start/sit metadata preserves the winning question title and answers in the description", () => {
+test("start/sit metadata preserves the question title and describes projections without live instructions", () => {
   assert.doesNotMatch(library, /startSitAnswerTitleSlugs/);
   assert.doesNotMatch(detail, /startSitAnswerTitleSlugs/);
   assert.match(detail, /Who Should I Start Week \$\{activeStartSitWeek\}/);
+  assert.doesNotMatch(detail, /const description = `Start /);
   assert.match(detail, /Half PPR: \$\{leader\.projection\.median/);
   assert.match(detail, /Matchups: \$\{decision\.left\.name\} vs\./);
   assert.match(detail, /filter\(\(side\) => side\.projection\.availabilityApplied\)/);

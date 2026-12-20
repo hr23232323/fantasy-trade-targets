@@ -5,6 +5,7 @@ import { getPlayerPage } from "./player-pages";
 import { getInjuryNewsUpdate } from "./injury-news";
 import { getReviewedAvailability } from "./availability";
 import { projectPlayerWeek, projectionWinner, startSitScoringFormats, type StartSitProjection } from "./start-sit-model.mjs";
+import { lineupKickoff, type LineupKickoff } from "./start-sit-kickoff.mjs";
 import { findPlanningWeek } from "./weekly-publication.mjs";
 
 export type StartSitConfig = {
@@ -71,6 +72,7 @@ export type StartSitSide = {
   team: string | null;
   opponent: string | null;
   projection: StartSitProjection;
+  lineup: LineupKickoff;
 };
 
 export type StartSitDecision = {
@@ -164,7 +166,7 @@ export function getStartSitSide(slug: string, week: number, receptionPoints: 0 |
   const injuryNews = getReviewedAvailability(slug, week) ?? getInjuryNewsUpdate(slug, week);
   const projection = projectPlayerWeek({ player, week, season: nflversePlayerRelease.season, opponentAllowed: allowed, leagueMedianAllowed: leagueMedian, receptionPoints, passingTdPoints: 4, availabilityOverride: injuryNews ? { week, factor: injuryNews.projectionFactor, label: injuryNews.status } : null });
   if (!projection) return null;
-  return { slug, name: page.name, position, team: team?.abbr ?? null, opponent: opponent?.abbr ?? null, projection };
+  return { slug, name: page.name, position, team: team?.abbr ?? null, opponent: opponent?.abbr ?? null, projection, lineup: { kickoff: lineupKickoff(game), final: game?.result != null } };
 }
 
 function isFantasyPosition(position: unknown): position is "QB" | "RB" | "WR" | "TE" {

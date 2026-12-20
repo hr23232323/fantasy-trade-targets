@@ -5,6 +5,7 @@ import AnalyticsPageView from "../../components/AnalyticsPageView";
 import JsonLd from "../../components/JsonLd";
 import PlayerPortrait from "../../components/PlayerPortrait";
 import PlayerThumbnail from "../../components/PlayerThumbnail";
+import { StartSitGameStatus, StartSitVerdict } from "../../components/StartSitKickoff";
 import TeamLogo from "../../components/TeamLogo";
 import { nflversePlayerRelease } from "../../lib/nflverse";
 import { getPlayerPage } from "../../lib/player-pages";
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     .filter((side) => side.projection.availabilityApplied)
     .map((side) => `${side.name}: ${side.projection.availability}`)
     .join("; ");
-  const description = `Start ${leader.name} in Week ${activeStartSitWeek}. Half PPR: ${leader.projection.median.toFixed(1)}–${trailer.projection.median.toFixed(1)}. Matchups: ${decision.left.name} vs. ${decision.left.opponent ?? "TBD"}; ${decision.right.name} vs. ${decision.right.opponent ?? "TBD"}.${availability ? ` Status: ${availability}.` : ""}`;
+  const description = `Week ${activeStartSitWeek} projection comparison. Half PPR: ${leader.projection.median.toFixed(1)} for ${leader.name}, ${trailer.projection.median.toFixed(1)} for ${trailer.name}. Matchups: ${decision.left.name} vs. ${decision.left.opponent ?? "TBD"}; ${decision.right.name} vs. ${decision.right.opponent ?? "TBD"}.${availability ? ` Status: ${availability}.` : ""}`;
   return {
     title,
     description,
@@ -82,14 +83,14 @@ export default async function StartSitComparisonPage({ params }: PageProps) {
   return (
     <>
       <AnalyticsPageView eventName="start_sit_comparison_viewed" properties={{ week: activeStartSitWeek, comparison: slug, position: comparison.position, leader: leader.slug, projected_gap: primary.winner.gap }} />
-      <JsonLd data={buildSchema(startSitPathForPlayers(comparison.leftSlug, comparison.rightSlug), comparison, decisions, verdict)} />
+      <JsonLd data={buildSchema(startSitPathForPlayers(comparison.leftSlug, comparison.rightSlug), comparison, decisions)} />
       <nav className="page-wrap flex flex-wrap gap-2 py-4 font-mono text-[10px] font-bold uppercase tracking-[0.08em] text-[#69706c]" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/who-should-i-start">Start / Sit</Link><span>/</span><span className="text-[#171c19]">{leftPage.name} vs. {rightPage.name}</span></nav>
 
       <section className="border-y border-[#171c19] bg-[#dfff4f]">
         <div className="page-wrap py-14 sm:py-20">
           <span className="eyebrow bg-white">Week {activeStartSitWeek} lineup decision · updated {updated}</span>
           <h1 className="mt-7 max-w-6xl text-[clamp(3rem,7vw,6.8rem)] font-black uppercase leading-[0.84] tracking-[-0.075em]">{leftPage.name} or {rightPage.name}: <span className="text-[#174f35]">who should I start?</span></h1>
-          <p className="mt-8 max-w-4xl border-l-4 border-[#171c19] pl-5 text-lg font-black leading-8">{verdict} The Half PPR projection is {leader.projection.median.toFixed(1)} to {trailer.projection.median.toFixed(1)}.</p>
+          <p className="mt-8 max-w-4xl border-l-4 border-[#171c19] pl-5 text-lg font-black leading-8"><StartSitVerdict left={{ ...primary.left.lineup, name: primary.left.name }} right={{ ...primary.right.lineup, name: primary.right.name }} verdict={verdict} /></p>
           <p className="mt-6 max-w-3xl text-sm leading-7 text-[#414742]">The lean blends recorded scoring, recent workload, opponent positional defense and only same-week listed availability. Recheck the official inactive list before kickoff.</p>
         </div>
       </section>
@@ -100,11 +101,11 @@ export default async function StartSitComparisonPage({ params }: PageProps) {
       </section>
 
       <section className="page-wrap pb-14">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-4"><div><span className="eyebrow">Scoring changes the call</span><h2 className="section-title mt-5">Week {activeStartSitWeek} projection by format.</h2></div><span className="font-mono text-xs font-bold uppercase">4 points per passing TD</span></div>
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-4"><div><span className="eyebrow">Projection comparison</span><h2 className="section-title mt-5">Week {activeStartSitWeek} projection by format.</h2></div><span className="font-mono text-xs font-bold uppercase">4 points per passing TD</span></div>
         <div className="grid gap-5">{decisions.map((decision) => {
           const winner = decision.winner.side === "left" ? decision.left : decision.right;
           const confidence = lowerConfidence(decision.left.projection.confidence, decision.right.projection.confidence);
-          return <article key={decision.scoring.key} className="border border-[#171c19] bg-white shadow-[4px_4px_0_#171c19]"><header className="flex flex-wrap items-center justify-between gap-3 border-b border-[#171c19] bg-[#171c19] px-5 py-4 text-white"><div><span className="font-mono text-[10px] font-black uppercase tracking-[0.08em] text-[#dfff4f]">{decision.scoring.label}</span><h3 className="mt-1 text-xl font-black">Start {winner.name}{decision.winner.close ? " — close call" : ""}</h3></div><div className="flex gap-2 font-mono text-[9px] font-black uppercase"><span className="border border-white/40 px-3 py-2">{decision.winner.gap.toFixed(1)}-point gap</span><span className="border border-white/40 px-3 py-2">{confidence} confidence</span></div></header><div className="grid gap-px bg-[#171c19] md:grid-cols-2"><ProjectionCard side={decision.left} recommended={decision.winner.side === "left"} /><ProjectionCard side={decision.right} recommended={decision.winner.side === "right"} /></div></article>;
+          return <article key={decision.scoring.key} className="border border-[#171c19] bg-white shadow-[4px_4px_0_#171c19]"><header className="flex flex-wrap items-center justify-between gap-3 border-b border-[#171c19] bg-[#171c19] px-5 py-4 text-white"><div><span className="font-mono text-[10px] font-black uppercase tracking-[0.08em] text-[#dfff4f]">{decision.scoring.label}</span><h3 className="mt-1 text-xl font-black">Higher projection: {winner.name}{decision.winner.close ? " · close projection" : ""}</h3></div><div className="flex gap-2 font-mono text-[9px] font-black uppercase"><span className="border border-white/40 px-3 py-2">{decision.winner.gap.toFixed(1)}-point gap</span><span className="border border-white/40 px-3 py-2">{confidence} confidence</span></div></header><div className="grid gap-px bg-[#171c19] md:grid-cols-2"><ProjectionCard side={decision.left} recommended={decision.winner.side === "left"} /><ProjectionCard side={decision.right} recommended={decision.winner.side === "right"} /></div></article>;
         })}</div>
         <p className="mt-5 text-xs leading-6 text-[#69706c]">Floor and ceiling show the lower and upper ends of the player&apos;s recent scoring range. The projection is the middle estimate after current role, matchup, and same-week availability are applied.</p>
       </section>
@@ -113,10 +114,10 @@ export default async function StartSitComparisonPage({ params }: PageProps) {
 
       {gradedDecision ? <ResultSection decision={gradedDecision} week={gradedWeek} /> : null}
 
-      {relatedDecisions.length ? <section className="page-wrap py-12"><div className="mb-7 max-w-3xl"><span className="eyebrow">More Week {activeStartSitWeek} decisions</span><h2 className="section-title mt-5">Keep working through the close calls.</h2></div><div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">{relatedDecisions.map(({ comparison: related, decision }) => {
+      {relatedDecisions.length ? <section className="page-wrap py-12"><div className="mb-7 max-w-3xl"><span className="eyebrow">More Week {activeStartSitWeek} comparisons</span><h2 className="section-title mt-5">Compare more weekly projections.</h2></div><div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">{relatedDecisions.map(({ comparison: related, decision }) => {
         const relatedLeader = decision.winner.side === "left" ? decision.left : decision.right;
         const relatedTrailer = decision.winner.side === "left" ? decision.right : decision.left;
-        return <Link key={related.slug} href={startSitPath(related.slug)} className="border border-[#171c19] bg-white p-5 shadow-[3px_3px_0_#171c19] hover:-translate-y-1 hover:bg-[#eefbc1]"><span className="font-mono text-[9px] font-black uppercase text-[#69706c]">{related.position} · {decision.winner.close ? "Close call" : `${decision.winner.gap.toFixed(1)}-point lean`}</span><strong className="mt-3 block text-lg leading-tight">{relatedLeader.name} over {relatedTrailer.name}</strong><span className="mt-3 block text-xs text-[#59605c]">{relatedLeader.projection.median.toFixed(1)}–{relatedTrailer.projection.median.toFixed(1)} Half PPR →</span></Link>;
+        return <Link key={related.slug} href={startSitPath(related.slug)} className="border border-[#171c19] bg-white p-5 shadow-[3px_3px_0_#171c19] hover:-translate-y-1 hover:bg-[#eefbc1]"><span className="font-mono text-[9px] font-black uppercase text-[#69706c]">{related.position} · {decision.winner.close ? "Close call" : `${decision.winner.gap.toFixed(1)}-point lean`}</span><strong className="mt-3 block text-lg leading-tight">{relatedLeader.name} vs. {relatedTrailer.name}</strong><span className="mt-3 block text-xs text-[#59605c]">{relatedLeader.projection.median.toFixed(1)}–{relatedTrailer.projection.median.toFixed(1)} Half PPR →</span></Link>;
       })}</div></section> : null}
 
       <section className="page-wrap grid gap-6 py-12 md:grid-cols-3">
@@ -132,10 +133,10 @@ export default async function StartSitComparisonPage({ params }: PageProps) {
 
 function PlayerCard({ page, side, recommended }: { page: NonNullable<ReturnType<typeof getPlayerPage>>; side: StartSitDecision["left"]; recommended: boolean }) {
   return <article className={`relative overflow-hidden border border-[#171c19] p-6 shadow-[5px_5px_0_#171c19] ${recommended ? "bg-[#dfff4f]" : "bg-white"}`}>
-    {recommended ? <span className="absolute right-4 top-4 bg-[#171c19] px-3 py-2 font-mono text-[10px] font-black uppercase text-white">Start lean</span> : null}
+    {recommended ? <span className="absolute right-4 top-4 bg-[#171c19] px-3 py-2 font-mono text-[10px] font-black uppercase text-white">Higher projection</span> : null}
     <div className="grid grid-cols-[112px_1fr] items-end gap-5"><div className="relative h-[148px] w-[112px]"><PlayerPortrait slug={page.slug} name={page.name} image={page.image} position={side.position} team={side.team} variant="card" sizes="112px" /></div><div><h2 className="text-3xl font-black leading-none tracking-[-0.05em]">{page.name}</h2><div className="mt-3 flex items-center gap-2"><TeamLogo team={side.team} size={32} /><span className="font-mono text-xs font-bold">{side.team ?? "—"} vs. {side.opponent ?? "TBD"}</span></div></div></div>
     <div className="mt-7 grid grid-cols-3 border border-[#171c19] bg-white/60 text-center"><Metric label="Floor" value={side.projection.floor.toFixed(1)} /><Metric label="Median" value={side.projection.median.toFixed(1)} /><Metric label="Ceiling" value={side.projection.ceiling.toFixed(1)} /></div>
-    <div className="mt-6 grid gap-2 text-sm sm:grid-cols-2"><p><strong>Recent PPG:</strong> {side.projection.recentPointsPerGame?.toFixed(1) ?? "—"}</p><p><strong>Recent volume:</strong> {side.projection.recentVolume?.toFixed(1) ?? "—"}</p><p><strong>Snap share:</strong> {side.projection.snapShare === null ? "—" : `${Math.round(side.projection.snapShare * 100)}%`}</p><p><strong>Availability:</strong> {side.projection.availability}</p></div>
+    <div className="mt-6 grid gap-2 text-sm sm:grid-cols-2"><p><strong>Recent PPG:</strong> {side.projection.recentPointsPerGame?.toFixed(1) ?? "—"}</p><p><strong>Recent volume:</strong> {side.projection.recentVolume?.toFixed(1) ?? "—"}</p><p><strong>Snap share:</strong> {side.projection.snapShare === null ? "—" : `${Math.round(side.projection.snapShare * 100)}%`}</p><p><strong>Availability:</strong> {side.projection.availability}</p><p><strong>Lineup status:</strong> <StartSitGameStatus game={side.lineup} /></p></div>
     <Link href={`/players/${side.slug}`} className="mt-6 inline-block font-mono text-[10px] font-black uppercase underline">Open player file →</Link>
   </article>;
 }
@@ -145,7 +146,7 @@ function lowerConfidence(left: string, right: string) { const rank = { Low: 0, M
 function factorSentence(side: StartSitDecision["left"]) { const usage = side.projection.usageFactor > 1.02 ? "recent role raises the estimate" : side.projection.usageFactor < 0.98 ? "recent role lowers the estimate" : "recent role is near baseline"; const matchup = side.projection.matchupFactor > 1.02 ? "the matchup helps" : side.projection.matchupFactor < 0.98 ? "the matchup is tougher" : "the matchup is neutral"; return `${side.name}: ${usage}, and ${matchup}.`; }
 
 function ProjectionCard({ side, recommended }: { side: StartSitDecision["left"]; recommended: boolean }) {
-  return <section className={`p-5 ${recommended ? "bg-[#dfff4f]" : "bg-[#f3f0e7]"}`}><div className="flex items-center gap-3"><PlayerThumbnail slug={side.slug} name={side.name} position={side.position} team={side.team} size={56} /><div><span className="font-mono text-[9px] font-black uppercase text-[#69706c]">{recommended ? "Recommended start" : "Other option"}</span><h4 className="mt-1 text-xl font-black tracking-[-0.035em]">{side.name}</h4><span className="text-xs text-[#59605c]">{side.team ?? "—"} vs. {side.opponent ?? "TBD"}</span></div></div><dl className="mt-5 grid grid-cols-3 border border-[#171c19] bg-white/70 text-center"><ProjectionMetric label="Floor" value={side.projection.floor} /><ProjectionMetric label="Projection" value={side.projection.median} emphasized /><ProjectionMetric label="Ceiling" value={side.projection.ceiling} /></dl></section>;
+  return <section className={`p-5 ${recommended ? "bg-[#dfff4f]" : "bg-[#f3f0e7]"}`}><div className="flex items-center gap-3"><PlayerThumbnail slug={side.slug} name={side.name} position={side.position} team={side.team} size={56} /><div><span className="font-mono text-[9px] font-black uppercase text-[#69706c]">{recommended ? "Higher projection" : "Lower projection"}</span><h4 className="mt-1 text-xl font-black tracking-[-0.035em]">{side.name}</h4><span className="text-xs text-[#59605c]">{side.team ?? "—"} vs. {side.opponent ?? "TBD"}</span></div></div><dl className="mt-5 grid grid-cols-3 border border-[#171c19] bg-white/70 text-center"><ProjectionMetric label="Floor" value={side.projection.floor} /><ProjectionMetric label="Projection" value={side.projection.median} emphasized /><ProjectionMetric label="Ceiling" value={side.projection.ceiling} /></dl></section>;
 }
 
 function ProjectionMetric({ label, value, emphasized = false }: { label: string; value: number; emphasized?: boolean }) {
@@ -161,8 +162,9 @@ function ResultSection({ decision, week }: { decision: StartSitDecision; week: n
   return <section className={`border-b border-[#171c19] ${correct ? "bg-[#dfff4f]" : "bg-[#ffb29a]"}`}><div className="page-wrap py-12"><span className="eyebrow bg-white">Week {week} final result</span><h2 className="section-title mt-6">{actualWinner.name} scored more. The pregame lean was {correct ? "right" : "wrong"}.</h2><p className="mt-5 text-sm">{decision.left.name}: {leftActual.toFixed(1)} Half PPR · {decision.right.name}: {rightActual.toFixed(1)} Half PPR.</p></div></section>;
 }
 
-function buildSchema(canonicalPath: string, comparison: NonNullable<ReturnType<typeof getStartSitComparison>>, decisions: StartSitDecision[], verdict: string) {
+function buildSchema(canonicalPath: string, comparison: NonNullable<ReturnType<typeof getStartSitComparison>>, decisions: StartSitDecision[]) {
   const left = getPlayerPage(comparison.leftSlug)!;
   const right = getPlayerPage(comparison.rightSlug)!;
-  return [{ "@context": "https://schema.org", "@type": "Article", headline: `${left.name} or ${right.name}: who should I start in Week ${activeStartSitWeek}?`, description: verdict, dateModified: nflversePlayerRelease.capturedAt, mainEntityOfPage: `${SITE_URL}${canonicalPath}`, author: { "@type": "Organization", name: "Fantasy Trade Target", url: SITE_URL } }, { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: `Should I start ${left.name} or ${right.name} in Week ${activeStartSitWeek}?`, acceptedAnswer: { "@type": "Answer", text: verdict } }, { "@type": "Question", name: "Does PPR scoring change the answer?", acceptedAnswer: { "@type": "Answer", text: decisions.map((decision) => `${decision.scoring.label}: ${decision.winner.side === "left" ? left.name : right.name}`).join("; ") } }] }];
+  const summary = `Week ${activeStartSitWeek} projections for ${left.name} and ${right.name}. Only actionable before both players’ scheduled kickoffs.`;
+  return [{ "@context": "https://schema.org", "@type": "Article", headline: `${left.name} or ${right.name}: who should I start in Week ${activeStartSitWeek}?`, description: summary, dateModified: nflversePlayerRelease.capturedAt, mainEntityOfPage: `${SITE_URL}${canonicalPath}`, author: { "@type": "Organization", name: "Fantasy Trade Target", url: SITE_URL } }, { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: `Should I start ${left.name} or ${right.name} in Week ${activeStartSitWeek}?`, acceptedAnswer: { "@type": "Answer", text: summary } }, { "@type": "Question", name: "Does PPR scoring change the answer?", acceptedAnswer: { "@type": "Answer", text: decisions.map((decision) => `${decision.scoring.label}: ${left.name} ${decision.left.projection.median.toFixed(1)}, ${right.name} ${decision.right.projection.median.toFixed(1)}`).join("; ") } }] }];
 }

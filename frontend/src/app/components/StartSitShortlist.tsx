@@ -3,6 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState, type FormEvent } from "react";
+import { lineupStatus, lineupStatusLabel } from "../lib/start-sit-kickoff.mjs";
+import { useStartSitClock } from "./StartSitKickoff";
 import { captureAnalytics } from "../lib/analytics";
 import type { StartSitBuilderPlayer } from "./StartSitBuilder";
 
@@ -23,6 +25,7 @@ export default function StartSitShortlist({
   players: StartSitBuilderPlayer[];
   reviewedPaths: Record<string, string>;
 }) {
+  const now = useStartSitClock(useMemo(() => players.map((player) => player.lineup), [players]));
   const [selectedSlugs, setSelectedSlugs] = useState<string[]>([]);
   const [playerName, setPlayerName] = useState("");
   const [scoring, setScoring] = useState<ScoringKey>("ppr");
@@ -31,8 +34,8 @@ export default function StartSitShortlist({
   const bySlug = useMemo(() => new Map(players.map((player) => [player.slug, player])), [players]);
   const byName = useMemo(() => new Map(players.map((player) => [player.name.toLowerCase(), player])), [players]);
   const eligiblePlayers = useMemo(() => players
-    .filter((player) => position === "FLEX" ? player.position !== "QB" : player.position === position)
-    .toSorted((left, right) => right.projections[scoring] - left.projections[scoring] || left.name.localeCompare(right.name)), [players, position, scoring]);
+    .filter((player) => (position === "FLEX" ? player.position !== "QB" : player.position === position) && lineupStatus(player.lineup, now) === "open")
+    .toSorted((left, right) => right.projections[scoring] - left.projections[scoring] || left.name.localeCompare(right.name)), [players, position, scoring, now]);
   const selected = selectedSlugs
     .flatMap((slug) => bySlug.get(slug) ?? [])
     .toSorted((left, right) => right.projections[scoring] - left.projections[scoring] || left.name.localeCompare(right.name));
@@ -52,6 +55,10 @@ export default function StartSitShortlist({
     if (selectedSlugs.includes(player.slug)) {
       setSelectedSlugs((slugs) => slugs.filter((slug) => slug !== player.slug));
       setError(null);
+      return;
+    }
+    if (lineupStatus(player.lineup, Date.now()) !== "open") {
+      setError("Choose a player with a confirmed upcoming kickoff.");
       return;
     }
     if (selectedSlugs.length >= 4) {
@@ -74,6 +81,7 @@ export default function StartSitShortlist({
     });
   }
 
+  const bestOpenSlug = selected.find((player) => lineupStatus(player.lineup, now) === "open")?.slug;
   const headToHeadPath = selected.length === 2 ? pathForPlayers(selected[0], selected[1], reviewedPaths) : null;
 
   return (
@@ -103,7 +111,7 @@ export default function StartSitShortlist({
 
           <div>
             <span className="font-mono text-[9px] font-black uppercase text-[#69706c]">Your shortlist</span>
-            <div className="mt-3 min-h-56 border border-[#171c19] bg-[#f3f0e7] p-4">{selected.length ? <ol className="space-y-3">{selected.map((player, index) => <li key={player.slug} className="grid grid-cols-[auto_auto_1fr_auto] items-center gap-3 border border-[#171c19] bg-white p-3"><span className={`grid h-8 w-8 place-items-center font-mono text-xs font-black ${index === 0 ? "bg-[#dfff4f]" : "bg-[#e6e2d7]"}`}>{index + 1}</span><span className="relative h-12 w-12 overflow-hidden border border-[#171c19] bg-[#f3f0e7]"><Image src={player.imageSrc} alt="" fill sizes="48px" className="object-cover object-top" /></span><span className="min-w-0"><strong className="block truncate">{player.name}</strong><span className="text-xs text-[#69706c]">{index === 0 ? "Best current projection" : `${player.projections[scoring].toFixed(1)} projected points`}</span></span><button type="button" onClick={() => addPlayer(player)} className="font-mono text-[9px] font-black uppercase underline">Remove</button></li>)}</ol> : <div className="grid min-h-48 place-items-center border border-dashed border-[#9d9a91] p-6 text-center"><p className="max-w-xs text-sm font-bold leading-6 text-[#69706c]">Choose two to four players to rank the decision in one place.</p></div>}</div>
+            <div className="mt-3 min-h-56 border border-[#171c19] bg-[#f3f0e7] p-4">{selected.length ? <ol className="space-y-3">{selected.map((player, index) => <li key={player.slug} className="grid grid-cols-[auto_auto_1fr_auto] items-center gap-3 border border-[#171c19] bg-white p-3"><span className={`grid h-8 w-8 place-items-center font-mono text-xs font-black ${player.slug === bestOpenSlug ? "bg-[#dfff4f]" : "bg-[#e6e2d7]"}`}>{index + 1}</span><span className="relative h-12 w-12 overflow-hidden border border-[#171c19] bg-[#f3f0e7]"><Image src={player.imageSrc} alt="" fill sizes="48px" className="object-cover object-top" /></span><span className="min-w-0"><strong className="block truncate">{player.name}</strong><span className="text-xs text-[#69706c]">{player.slug === bestOpenSlug ? "Best current projection" : lineupStatus(player.lineup, now) === "open" ? `${player.projections[scoring].toFixed(1)} projected points` : lineupStatusLabel(lineupStatus(player.lineup, now))}</span></span><button type="button" onClick={() => addPlayer(player)} className="font-mono text-[9px] font-black uppercase underline">Remove</button></li>)}</ol> : <div className="grid min-h-48 place-items-center border border-dashed border-[#9d9a91] p-6 text-center"><p className="max-w-xs text-sm font-bold leading-6 text-[#69706c]">Choose two to four players to rank the decision in one place.</p></div>}</div>
             {headToHeadPath ? <Link href={headToHeadPath} onClick={() => captureAnalytics("start_sit_shortlist_comparison_opened", { scoring, reviewed_pair: Boolean(reviewedPaths[[selected[0].slug, selected[1].slug].sort().join("|")]) })} className="mt-4 block border border-[#171c19] bg-[#dfff4f] px-5 py-4 text-center font-mono text-[10px] font-black uppercase shadow-[3px_3px_0_#171c19] hover:bg-[#8bcfff]">Open the full head-to-head →</Link> : null}
           </div>
         </div>
