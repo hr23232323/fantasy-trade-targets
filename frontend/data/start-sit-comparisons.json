@@ -4198,5 +4198,180 @@
     "rightSlug": "trey-mcbride-te",
     "position": "FLEX",
     "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "christian-watson-vs-james-cook",
+    "leftSlug": "christian-watson-wr",
+    "rightSlug": "james-cook-rb",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "james-cook-vs-justin-jefferson",
+    "leftSlug": "james-cook-rb",
+    "rightSlug": "justin-jefferson-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "bijan-robinson-vs-christian-watson",
+    "leftSlug": "bijan-robinson-rb",
+    "rightSlug": "christian-watson-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "ashton-jeanty-vs-bijan-robinson",
+    "leftSlug": "ashton-jeanty-rb",
+    "rightSlug": "bijan-robinson-rb",
+    "position": "RB",
+    "selectionReason": "Two relevant running-back options in a similar weekly range, compared through touches, receiving work, matchup and current availability."
+  },
+  {
+    "slug": "derrick-henry-vs-tony-pollard",
+    "leftSlug": "derrick-henry-rb",
+    "rightSlug": "tony-pollard-rb",
+    "position": "RB",
+    "selectionReason": "Two relevant running-back options in a similar weekly range, compared through touches, receiving work, matchup and current availability."
+  },
+  {
+    "slug": "jonah-coleman-vs-zay-flowers",
+    "leftSlug": "jonah-coleman-rb",
+    "rightSlug": "zay-flowers-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "ceedee-lamb-vs-jonah-coleman",
+    "leftSlug": "ceedee-lamb-wr",
+    "rightSlug": "jonah-coleman-rb",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "devonta-smith-vs-drake-london",
+    "leftSlug": "devonta-smith-wr",
+    "rightSlug": "drake-london-wr",
+    "position": "WR",
+    "selectionReason": "Two relevant wide-receiver options in a similar weekly range, compared through targets, snap share, matchup and current availability."
+  },
+  {
+    "slug": "brock-bowers-vs-george-pickens",
+    "leftSlug": "brock-bowers-te",
+    "rightSlug": "george-pickens-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "derrick-henry-vs-parker-washington",
+    "leftSlug": "derrick-henry-rb",
+    "rightSlug": "parker-washington-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "jonah-coleman-vs-justin-jefferson",
+    "leftSlug": "jonah-coleman-rb",
+    "rightSlug": "justin-jefferson-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "devonta-smith-vs-jonah-coleman",
+    "leftSlug": "devonta-smith-wr",
+    "rightSlug": "jonah-coleman-rb",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "devonta-smith-vs-justin-jefferson",
+    "leftSlug": "devonta-smith-wr",
+    "rightSlug": "justin-jefferson-wr",
+    "position": "WR",
+    "selectionReason": "Two relevant wide-receiver options in a similar weekly range, compared through targets, snap share, matchup and current availability."
+  },
+  {
+    "slug": "devonta-smith-vs-javonte-williams",
+    "leftSlug": "devonta-smith-wr",
+    "rightSlug": "javonte-williams-rb",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "javonte-williams-vs-tony-pollard",
+    "leftSlug": "javonte-williams-rb",
+    "rightSlug": "tony-pollard-rb",
+    "position": "RB",
+    "selectionReason": "Two relevant running-back options in a similar weekly range, compared through touches, receiving work, matchup and current availability."
+  },
+  {
+    "slug": "brock-bowers-vs-jonah-coleman",
+    "leftSlug": "brock-bowers-te",
+    "rightSlug": "jonah-coleman-rb",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "derrick-henry-vs-devonta-smith",
+    "leftSlug": "derrick-henry-rb",
+    "rightSlug": "devonta-smith-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "derrick-henry-vs-justin-jefferson",
+    "leftSlug": "derrick-henry-rb",
+    "rightSlug": "justin-jefferson-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "george-pickens-vs-jonah-coleman",
+    "leftSlug": "george-pickens-wr",
+    "rightSlug": "jonah-coleman-rb",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "devonta-smith-vs-tony-pollard",
+    "leftSlug": "devonta-smith-wr",
+    "rightSlug": "tony-pollard-rb",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "drake-london-vs-tony-pollard",
+    "leftSlug": "drake-london-wr",
+    "rightSlug": "tony-pollard-rb",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "brock-bowers-vs-george-kittle",
+    "leftSlug": "brock-bowers-te",
+    "rightSlug": "george-kittle-te",
+    "position": "TE",
+    "selectionReason": "Two relevant tight-end options in a similar weekly range, compared through targets, snap share, matchup and current availability."
+  },
+  {
+    "slug": "parker-washington-vs-zay-flowers",
+    "leftSlug": "parker-washington-wr",
+    "rightSlug": "zay-flowers-wr",
+    "position": "WR",
+    "selectionReason": "Two relevant wide-receiver options in a similar weekly range, compared through targets, snap share, matchup and current availability."
+  },
+  {
+    "slug": "derrick-henry-vs-tee-higgins",
+    "leftSlug": "derrick-henry-rb",
+    "rightSlug": "tee-higgins-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
+  },
+  {
+    "slug": "george-kittle-vs-george-pickens",
+    "leftSlug": "george-kittle-te",
+    "rightSlug": "george-pickens-wr",
+    "position": "FLEX",
+    "selectionReason": "Two viable FLEX options with similar weekly projections, compared through recent opportunity, scoring format, matchup and current availability."
   }
 ]
