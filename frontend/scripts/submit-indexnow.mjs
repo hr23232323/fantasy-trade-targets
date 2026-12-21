@@ -161,6 +161,7 @@ const changedPaths = [
   "/market",
   "/nfl-picks-predictions",
   "/nfl-confidence-pool-picks",
+  "/nfl-score-predictions",
   "/nfl-survivor-picks",
   "/nfl-score-predictor",
   "/betting-calculators",

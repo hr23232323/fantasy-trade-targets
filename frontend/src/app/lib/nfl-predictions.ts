@@ -54,6 +54,7 @@ export function atsWeekPath(week: number) { return `/nfl-picks-against-the-sprea
 export function totalsWeekPath(week: number) { return `/nfl-over-under-picks/week-${week}`; }
 export function straightUpWeekPath(week: number) { return `/nfl-straight-up-picks/week-${week}`; }
 export function scorePredictionsWeekPath(week: number) { return `/nfl-score-predictions/week-${week}`; }
+export function scorePredictionsHubPath() { return "/nfl-score-predictions"; }
 export function survivorWeekPath(week: number) { return `/nfl-survivor-picks/week-${week}`; }
 export function survivorHubPath() { return "/nfl-survivor-picks"; }
 export function confidenceWeekPath(week: number) { return `/nfl-confidence-pool-picks/week-${week}`; }

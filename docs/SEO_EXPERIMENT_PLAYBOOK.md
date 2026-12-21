@@ -1,6 +1,6 @@
 # SEO experiment and scale playbook
 
-Last updated: 2026-12-12
+Last updated: 2026-12-21
 Owner: Fantasy Trade Target
 
 ## The operating rule
@@ -34,7 +34,7 @@ Player comparisons are the control. They already earned page-one impressions and
 | E16: ROS player comparisons | “Player A or Player B rest of season?” | One hub plus 140 curated same-position decisions | `rest_of_season_comparisons_viewed` plus `rest_of_season_comparison_viewed` | Proven; the latest final 28-day window produced 831 clicks from 27,975 impressions at 2.97% CTR and average position 6.84, so the cohort expanded by 40 close current decisions |
 | E22: redraft trade finder | “Should I trade Player A for Player B?” | One finder plus 50 reviewed one-for-one decisions | `trade_finder_viewed`, `trade_finder_submitted` and `trade_decision_viewed` | Expanded after the first six detail pages earned impressions at average position 6.3; new pairs preserve the original URLs and prioritize observed search demand |
 | E17: NFL picks and predictions | “NFL Week N picks / predictions / ATS / over-under” | One hub, three weekly boards and one file per game | `nfl_prediction_hub_viewed`, `nfl_prediction_week_viewed`, `nfl_ats_picks_viewed`, `nfl_totals_picks_viewed`, `nfl_game_prediction_viewed` | Licensed nflverse lines plus a frozen-at-kickoff FTT model; archives remain stable and current refreshes publish a four-week planning runway |
-| E18: NFL pool and score decisions | “NFL score predictions / straight-up / survivor / confidence pool picks” | Four distinct weekly boards, a four-week planning runway, and evergreen current-week survivor and confidence pages | `nfl_score_predictions_viewed`, `nfl_straight_up_picks_viewed`, `nfl_survivor_picks_viewed`, `nfl_confidence_pool_picks_viewed` | Weekly archives continue automatically; survivor and confidence snippets expose the current top pick while stable “this week” destinations avoid duplicate evidence |
+| E18: NFL pool and score decisions | “NFL score predictions / straight-up / survivor / confidence pool picks” | Four distinct weekly boards, a four-week planning runway, and evergreen current-week score, survivor and confidence pages | `nfl_score_predictions_viewed`, `nfl_straight_up_picks_viewed`, `nfl_survivor_picks_viewed`, `nfl_confidence_pool_picks_viewed` | Weekly archives continue automatically; stable “this week” destinations advance with each release while preserving dated evidence |
 | E19: NFL betting utilities and team trends | “odds calculator / NFL score predictor / NFL ATS records” | Two evergreen tools, one ATS hub and 32 team trend files | `odds_calculator_viewed`, `nfl_score_predictor_viewed`, `nfl_ats_records_viewed`, `nfl_team_betting_trends_viewed` | 35-page cohort uses deterministic odds math and completed-game nflverse records; team pages refresh after results publish |
 | E20: betting calculator suite | “parlay / no-vig / hedge / Kelly calculator” | One collection hub plus four distinct interactive tools | `betting_calculators_viewed`, `parlay_calculator_viewed`, `no_vig_calculator_viewed`, `hedge_calculator_viewed`, `kelly_calculator_viewed` | Five-page utility cohort uses only deterministic user-entered math; no live odds, accounts, wagers or affiliate flow |
 | E21: combination and line calculators | “round robin / arbitrage / teaser calculator” | Three distinct interactive tools plus implied-probability depth on the existing odds URL | `round_robin_calculator_viewed`, `arbitrage_calculator_viewed`, `teaser_calculator_viewed` | Three-page expansion uses user-entered prices only; implied-probability demand strengthens the canonical odds calculator instead of creating a duplicate URL |
@@ -66,6 +66,15 @@ Player comparisons are the control. They already earned page-one impressions and
 - Prediction detail pages earned 11,655 impressions in the same window, but their answer-first title revision only launched on December 10. No second snippet change or broad URL expansion is made before that test has a clean measurement window.
 - Sitewide impressions rose 22% week over week while clicks fell 26.6%, from 552 to 405. This release therefore concentrates authority on a proven high-CTR intent rather than adding a speculative batch.
 - PostHog remains unavailable because the connected MCP requires reauthentication. No engagement or conversion claim is inferred from the missing behavioral data.
+
+## December 21 freshness and score destination decision
+
+- The December 17–21 scheduled publications fetched a valid fresh Tradyr market, but then restored the older market because comparison-inventory coverage was incorrectly coupled to market validity. The comparison routes already suppress pairs missing one of their required markets, while separate publication validators enforce score, rank, identity and corruption rules. Routine redraft-list churn no longer rolls back a fresher valid release.
+- The latest complete Search Console comparison uses December 10–16 against December 3–9. Sitewide clicks moved from 438 to 360 and impressions from 32,232 to 22,096 during the late-season decline, while CTR improved from 1.36% to 1.63%.
+- Score-prediction pages improved from one click on 279 impressions at 0.36% CTR and average position 9.37 to eight clicks on 293 impressions at 2.73% CTR and average position 7.63. E18 therefore adds `/nfl-score-predictions` as a stable current-week board while keeping every `/week-N` archive intact.
+- Rookie-pick pages were the strongest current family at 33 clicks from 384 impressions, 8.59% CTR and average position 4.61. Their existing exact-pick set remains unchanged because the current validated market does not yet support a responsibly distinct expansion.
+- Prediction detail snippets remain unchanged: their CTR held at 0.50% while impressions fell seasonally, so another title rewrite would interrupt the current test without positive evidence.
+- Search Console data after December 16 appears incomplete and is excluded from the scale decision. PostHog requires reauthentication, so no behavior or conversion claim is inferred.
 
 ## December 4 scale and CTR decision
 
