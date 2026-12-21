@@ -95,11 +95,6 @@
     "rightSlug": "parker-washington-wr"
   },
   {
-    "slug": "bucky-irving-for-george-pickens",
-    "leftSlug": "bucky-irving-rb",
-    "rightSlug": "george-pickens-wr"
-  },
-  {
     "slug": "christian-watson-for-chase-brown",
     "leftSlug": "christian-watson-wr",
     "rightSlug": "chase-brown-rb"
@@ -248,5 +243,10 @@
     "slug": "amon-ra-st-brown-for-kenneth-walker",
     "leftSlug": "amon-ra-st-brown-wr",
     "rightSlug": "kenneth-walker-rb"
+  },
+  {
+    "slug": "christian-mccaffrey-for-jaxon-smith-njigba",
+    "leftSlug": "christian-mccaffrey-rb",
+    "rightSlug": "jaxon-smith-njigba-wr"
   }
 ]

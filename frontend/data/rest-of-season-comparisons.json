@@ -28,24 +28,10 @@
     "selectionReason": "Two current rest-of-season options close enough in role, projection and remaining schedule to create a meaningful roster or trade decision."
   },
   {
-    "slug": "bucky-irving-vs-kenneth-walker",
-    "leftSlug": "bucky-irving-rb",
-    "rightSlug": "kenneth-walker-rb",
-    "position": "RB",
-    "selectionReason": "A current availability change makes this a timely rest-of-season roster decision between players with comparable market and role expectations."
-  },
-  {
     "slug": "josh-jacobs-vs-tony-pollard",
     "leftSlug": "josh-jacobs-rb",
     "rightSlug": "tony-pollard-rb",
     "position": "RB",
-    "selectionReason": "A current availability change makes this a timely rest-of-season roster decision between players with comparable market and role expectations."
-  },
-  {
-    "slug": "dalton-kincaid-vs-tucker-kraft",
-    "leftSlug": "dalton-kincaid-te",
-    "rightSlug": "tucker-kraft-te",
-    "position": "TE",
     "selectionReason": "A current availability change makes this a timely rest-of-season roster decision between players with comparable market and role expectations."
   },
   {
@@ -224,13 +210,6 @@
     "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
   },
   {
-    "slug": "harold-fannin-vs-juwan-johnson",
-    "leftSlug": "harold-fannin-te",
-    "rightSlug": "juwan-johnson-te",
-    "position": "TE",
-    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
-  },
-  {
     "slug": "harold-fannin-vs-travis-kelce",
     "leftSlug": "harold-fannin-te",
     "rightSlug": "travis-kelce-te",
@@ -357,13 +336,6 @@
     "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
   },
   {
-    "slug": "colston-loveland-vs-tucker-kraft",
-    "leftSlug": "colston-loveland-te",
-    "rightSlug": "tucker-kraft-te",
-    "position": "TE",
-    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
-  },
-  {
     "slug": "dak-prescott-vs-matthew-stafford",
     "leftSlug": "dak-prescott-qb",
     "rightSlug": "matthew-stafford-qb",
@@ -402,13 +374,6 @@
     "slug": "bijan-robinson-vs-christian-mccaffrey",
     "leftSlug": "bijan-robinson-rb",
     "rightSlug": "christian-mccaffrey-rb",
-    "position": "RB",
-    "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
-  },
-  {
-    "slug": "bucky-irving-vs-chuba-hubbard",
-    "leftSlug": "bucky-irving-rb",
-    "rightSlug": "chuba-hubbard-rb",
     "position": "RB",
     "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
   },
@@ -472,13 +437,6 @@
     "slug": "colston-loveland-vs-sam-laporta",
     "leftSlug": "colston-loveland-te",
     "rightSlug": "sam-laporta-te",
-    "position": "TE",
-    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
-  },
-  {
-    "slug": "sam-laporta-vs-tucker-kraft",
-    "leftSlug": "sam-laporta-te",
-    "rightSlug": "tucker-kraft-te",
     "position": "TE",
     "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
   },
@@ -791,13 +749,6 @@
     "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
   },
   {
-    "slug": "bucky-irving-vs-jonathan-taylor",
-    "leftSlug": "bucky-irving-rb",
-    "rightSlug": "jonathan-taylor-rb",
-    "position": "RB",
-    "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
-  },
-  {
     "slug": "bhayshul-tuten-vs-derrick-henry",
     "leftSlug": "bhayshul-tuten-rb",
     "rightSlug": "derrick-henry-rb",
@@ -822,13 +773,6 @@
     "slug": "christian-mccaffrey-vs-chuba-hubbard",
     "leftSlug": "christian-mccaffrey-rb",
     "rightSlug": "chuba-hubbard-rb",
-    "position": "RB",
-    "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
-  },
-  {
-    "slug": "bucky-irving-vs-jonah-coleman",
-    "leftSlug": "bucky-irving-rb",
-    "rightSlug": "jonah-coleman-rb",
     "position": "RB",
     "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
   },
@@ -945,13 +889,6 @@
     "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
   },
   {
-    "slug": "chig-okonkwo-vs-tucker-kraft",
-    "leftSlug": "chig-okonkwo-te",
-    "rightSlug": "tucker-kraft-te",
-    "position": "TE",
-    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
-  },
-  {
     "slug": "tj-hockenson-vs-travis-kelce",
     "leftSlug": "tj-hockenson-te",
     "rightSlug": "travis-kelce-te",
@@ -976,6 +913,69 @@
     "slug": "chig-okonkwo-vs-dalton-kincaid",
     "leftSlug": "chig-okonkwo-te",
     "rightSlug": "dalton-kincaid-te",
+    "position": "TE",
+    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "bijan-robinson-vs-james-cook",
+    "leftSlug": "bijan-robinson-rb",
+    "rightSlug": "james-cook-rb",
+    "position": "RB",
+    "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "bijan-robinson-vs-chuba-hubbard",
+    "leftSlug": "bijan-robinson-rb",
+    "rightSlug": "chuba-hubbard-rb",
+    "position": "RB",
+    "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "ashton-jeanty-vs-javonte-williams",
+    "leftSlug": "ashton-jeanty-rb",
+    "rightSlug": "javonte-williams-rb",
+    "position": "RB",
+    "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "blake-corum-vs-tony-pollard",
+    "leftSlug": "blake-corum-rb",
+    "rightSlug": "tony-pollard-rb",
+    "position": "RB",
+    "selectionReason": "Two high-interest running backs close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "tj-hockenson-vs-tyler-warren",
+    "leftSlug": "tj-hockenson-te",
+    "rightSlug": "tyler-warren-te",
+    "position": "TE",
+    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "colston-loveland-vs-kyle-pitts",
+    "leftSlug": "colston-loveland-te",
+    "rightSlug": "kyle-pitts-te",
+    "position": "TE",
+    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "dalton-kincaid-vs-pat-freiermuth",
+    "leftSlug": "dalton-kincaid-te",
+    "rightSlug": "pat-freiermuth-te",
+    "position": "TE",
+    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "george-kittle-vs-harold-fannin",
+    "leftSlug": "george-kittle-te",
+    "rightSlug": "harold-fannin-te",
+    "position": "TE",
+    "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
+  },
+  {
+    "slug": "michael-mayer-vs-pat-freiermuth",
+    "leftSlug": "michael-mayer-te",
+    "rightSlug": "pat-freiermuth-te",
     "position": "TE",
     "selectionReason": "Two high-interest tight ends close enough in the current rest-of-season model to create a real roster or trade decision."
   }

@@ -72,9 +72,6 @@
     "slug": "derrick-henry-rb"
   },
   {
-    "slug": "bucky-irving-rb"
-  },
-  {
     "slug": "matthew-golden-wr"
   },
   {
@@ -258,9 +255,6 @@
     "slug": "deebo-samuel-wr"
   },
   {
-    "slug": "tucker-kraft-te"
-  },
-  {
     "slug": "dalton-kincaid-te"
   },
   {
@@ -298,5 +292,11 @@
   },
   {
     "slug": "baker-mayfield-qb"
+  },
+  {
+    "slug": "kyle-monangai-rb"
+  },
+  {
+    "slug": "hunter-henry-te"
   }
 ]

@@ -1,20 +1,13 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T10:55:38.897Z",
+  "updatedAt": "2026-12-21T23:52:08.110Z",
   "week": 15,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-20T10:55:38.897Z"
+    "publishedAt": "2026-12-21T23:52:08.110Z"
   },
   "updates": [
-    {
-      "slug": "bucky-irving-rb",
-      "status": "Out",
-      "injury": "Ankle",
-      "detail": "Bucky Irving is listed out on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
     {
       "slug": "trevor-lawrence-qb",
       "status": "Out",
@@ -44,6 +37,13 @@
       "projectionFactor": 0
     },
     {
+      "slug": "bucky-irving-rb",
+      "status": "Out",
+      "injury": "Ankle",
+      "detail": "Bucky Irving is listed out on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
       "slug": "drake-maye-qb",
       "status": "Out",
       "injury": "Fibula",
@@ -65,17 +65,17 @@
       "projectionFactor": 0.88
     },
     {
-      "slug": "mike-evans-wr",
-      "status": "Questionable",
-      "injury": "Achilles",
-      "detail": "Mike Evans is listed questionable on the Week 15 team report because of an achilles injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
-    },
-    {
       "slug": "jeremiyah-love-rb",
       "status": "Questionable",
       "injury": "Ankle",
       "detail": "Jeremiyah Love is listed questionable on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
+    },
+    {
+      "slug": "mike-evans-wr",
+      "status": "Questionable",
+      "injury": "Achilles",
+      "detail": "Mike Evans is listed questionable on the Week 15 team report because of an achilles injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0.88
     },
     {
@@ -86,10 +86,10 @@
       "projectionFactor": 0.88
     },
     {
-      "slug": "ollie-gordon-rb",
+      "slug": "deebo-samuel-wr",
       "status": "Questionable",
-      "injury": "Ankle",
-      "detail": "Ollie Gordon is listed questionable on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "injury": "Shoulder",
+      "detail": "Deebo Samuel is listed questionable on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0.88
     }
   ]
