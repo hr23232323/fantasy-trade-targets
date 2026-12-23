@@ -1,96 +1,96 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T12:49:42.102Z",
-  "week": 15,
+  "updatedAt": "2026-12-23T12:24:06.456Z",
+  "week": 16,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-22T12:49:42.102Z"
+    "publishedAt": "2026-12-23T12:24:06.456Z"
   },
   "updates": [
     {
-      "slug": "trevor-lawrence-qb",
-      "status": "Out",
-      "injury": "Concussion",
-      "detail": "Trevor Lawrence is listed out on the Week 15 team report because of concussion. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "quinshon-judkins-rb",
-      "status": "Out",
-      "injury": "Concussion",
-      "detail": "Quinshon Judkins is listed out on the Week 15 team report because of concussion. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "colston-loveland-te",
-      "status": "Out",
-      "injury": "Knee",
-      "detail": "Colston Loveland is listed out on the Week 15 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "dallas-goedert-te",
-      "status": "Out",
-      "injury": "Shoulder",
-      "detail": "Dallas Goedert is listed out on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "bucky-irving-rb",
-      "status": "Out",
-      "injury": "Ankle",
-      "detail": "Bucky Irving is listed out on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "drake-maye-qb",
-      "status": "Out",
-      "injury": "Fibula",
-      "detail": "Drake Maye is listed out on the Week 15 team report because of a fibula injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "tyler-shough-qb",
-      "status": "Out",
-      "injury": "Shoulder",
-      "detail": "Tyler Shough is listed out on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
+      "slug": "saquon-barkley-rb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Neck",
+      "detail": "Saquon Barkley is listed did not participate in practice on the Week 16 team report because of a neck injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
     },
     {
       "slug": "zach-charbonnet-rb",
-      "status": "Questionable",
+      "status": "Did Not Participate In Practice",
+      "injury": "Concussion",
+      "detail": "Zach Charbonnet is listed did not participate in practice on the Week 16 team report because of concussion. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "stefon-diggs-wr",
+      "status": "Did Not Participate In Practice",
       "injury": "Knee",
-      "detail": "Zach Charbonnet is listed questionable on the Week 15 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
+      "detail": "Stefon Diggs is listed did not participate in practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
     },
     {
-      "slug": "mike-evans-wr",
-      "status": "Questionable",
-      "injury": "Achilles",
-      "detail": "Mike Evans is listed questionable on the Week 15 team report because of an achilles injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
+      "slug": "christian-watson-wr",
+      "status": "Limited practice",
+      "injury": "Quadricep",
+      "detail": "Christian Watson is listed limited practice on the Week 16 team report because of a quadricep injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
     },
     {
-      "slug": "jeremiyah-love-rb",
-      "status": "Questionable",
+      "slug": "joe-burrow-qb",
+      "status": "Limited practice",
+      "injury": "Ribs",
+      "detail": "Joe Burrow is listed limited practice on the Week 16 team report because of a ribs injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "josh-jacobs-rb",
+      "status": "Limited practice",
+      "injury": "Finger",
+      "detail": "Josh Jacobs is listed limited practice on the Week 16 team report because of a finger injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "davante-adams-wr",
+      "status": "Limited practice",
+      "injury": "Hamstring",
+      "detail": "Davante Adams is listed limited practice on the Week 16 team report because of a hamstring injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "chase-brown-rb",
+      "status": "Limited practice",
       "injury": "Ankle",
-      "detail": "Jeremiyah Love is listed questionable on the Week 15 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
+      "detail": "Chase Brown is listed limited practice on the Week 16 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "aaron-jones-rb",
+      "status": "Limited practice",
+      "injury": "Knee",
+      "detail": "Aaron Jones is listed limited practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
     },
     {
       "slug": "tj-hockenson-te",
-      "status": "Questionable",
+      "status": "Limited practice",
       "injury": "Chest",
-      "detail": "T.J. Hockenson is listed questionable on the Week 15 team report because of a chest injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
+      "detail": "T.J. Hockenson is listed limited practice on the Week 16 team report because of a chest injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
     },
     {
-      "slug": "deebo-samuel-wr",
-      "status": "Questionable",
-      "injury": "Shoulder",
-      "detail": "Deebo Samuel is listed questionable on the Week 15 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
+      "slug": "colston-loveland-te",
+      "status": "Limited practice",
+      "injury": "Knee",
+      "detail": "Colston Loveland is listed limited practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "tank-dell-wr",
+      "status": "Limited practice",
+      "injury": "Abdomen",
+      "detail": "Tank Dell is listed limited practice on the Week 16 team report because of an abdomen injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
     }
   ]
 }
