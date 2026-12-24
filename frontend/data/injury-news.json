@@ -1,18 +1,39 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T12:24:06.456Z",
+  "updatedAt": "2026-12-24T12:32:15.846Z",
   "week": 16,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-23T12:24:06.456Z"
+    "publishedAt": "2026-12-24T12:32:15.846Z"
   },
   "updates": [
     {
       "slug": "saquon-barkley-rb",
-      "status": "Did Not Participate In Practice",
+      "status": "Out",
       "injury": "Neck",
-      "detail": "Saquon Barkley is listed did not participate in practice on the Week 16 team report because of a neck injury. Check the official inactive list before kickoff.",
+      "detail": "Saquon Barkley is listed out on the Week 16 team report because of a neck injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "tank-dell-wr",
+      "status": "Questionable",
+      "injury": "Abdomen",
+      "detail": "Tank Dell is listed questionable on the Week 16 team report because of an abdomen injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0.88
+    },
+    {
+      "slug": "bijan-robinson-rb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Knee",
+      "detail": "Bijan Robinson is listed did not participate in practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "carnell-tate-wr",
+      "status": "Did Not Participate In Practice",
+      "injury": "Ankle",
+      "detail": "Carnell Tate is listed did not participate in practice on the Week 16 team report because of an ankle injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
@@ -23,73 +44,52 @@
       "projectionFactor": 1
     },
     {
-      "slug": "stefon-diggs-wr",
+      "slug": "mike-evans-wr",
+      "status": "Did Not Participate In Practice",
+      "injury": "Achilles",
+      "detail": "Mike Evans is listed did not participate in practice on the Week 16 team report because of an achilles injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "deebo-samuel-wr",
+      "status": "Did Not Participate In Practice",
+      "injury": "Shoulder",
+      "detail": "Deebo Samuel is listed did not participate in practice on the Week 16 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
+      "slug": "pat-freiermuth-te",
       "status": "Did Not Participate In Practice",
       "injury": "Knee",
-      "detail": "Stefon Diggs is listed did not participate in practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "detail": "Pat Freiermuth is listed did not participate in practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
-      "slug": "christian-watson-wr",
-      "status": "Limited practice",
-      "injury": "Quadricep",
-      "detail": "Christian Watson is listed limited practice on the Week 16 team report because of a quadricep injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "joe-burrow-qb",
-      "status": "Limited practice",
-      "injury": "Ribs",
-      "detail": "Joe Burrow is listed limited practice on the Week 16 team report because of a ribs injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "josh-jacobs-rb",
-      "status": "Limited practice",
-      "injury": "Finger",
-      "detail": "Josh Jacobs is listed limited practice on the Week 16 team report because of a finger injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "davante-adams-wr",
-      "status": "Limited practice",
-      "injury": "Hamstring",
-      "detail": "Davante Adams is listed limited practice on the Week 16 team report because of a hamstring injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "chase-brown-rb",
-      "status": "Limited practice",
-      "injury": "Ankle",
-      "detail": "Chase Brown is listed limited practice on the Week 16 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "aaron-jones-rb",
-      "status": "Limited practice",
+      "slug": "michael-mayer-te",
+      "status": "Did Not Participate In Practice",
       "injury": "Knee",
-      "detail": "Aaron Jones is listed limited practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "detail": "Michael Mayer is listed did not participate in practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
-      "slug": "tj-hockenson-te",
-      "status": "Limited practice",
-      "injury": "Chest",
-      "detail": "T.J. Hockenson is listed limited practice on the Week 16 team report because of a chest injury. Check the official inactive list before kickoff.",
+      "slug": "drake-maye-qb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Fibula",
+      "detail": "Drake Maye is listed did not participate in practice on the Week 16 team report because of a fibula injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
-      "slug": "colston-loveland-te",
-      "status": "Limited practice",
-      "injury": "Knee",
-      "detail": "Colston Loveland is listed limited practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "slug": "travis-hunter-wr",
+      "status": "Did Not Participate In Practice",
+      "injury": "Thumb",
+      "detail": "Travis Hunter is listed did not participate in practice on the Week 16 team report because of a thumb injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     },
     {
-      "slug": "tank-dell-wr",
-      "status": "Limited practice",
-      "injury": "Abdomen",
-      "detail": "Tank Dell is listed limited practice on the Week 16 team report because of an abdomen injury. Check the official inactive list before kickoff.",
+      "slug": "tre-harris-wr",
+      "status": "Did Not Participate In Practice",
+      "injury": "Back",
+      "detail": "Tre' Harris is listed did not participate in practice on the Week 16 team report because of a back injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     }
   ]
