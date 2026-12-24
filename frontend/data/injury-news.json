@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T12:32:15.846Z",
+  "updatedAt": "2026-12-24T19:36:51.986Z",
   "week": 16,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-24T12:32:15.846Z"
+    "publishedAt": "2026-12-24T19:36:51.986Z"
   },
   "updates": [
     {
@@ -72,6 +72,13 @@
       "projectionFactor": 1
     },
     {
+      "slug": "bucky-irving-rb",
+      "status": "Did Not Participate In Practice",
+      "injury": "Ankle",
+      "detail": "Bucky Irving is listed did not participate in practice on the Week 16 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 1
+    },
+    {
       "slug": "drake-maye-qb",
       "status": "Did Not Participate In Practice",
       "injury": "Fibula",
@@ -83,13 +90,6 @@
       "status": "Did Not Participate In Practice",
       "injury": "Thumb",
       "detail": "Travis Hunter is listed did not participate in practice on the Week 16 team report because of a thumb injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "tre-harris-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Back",
-      "detail": "Tre' Harris is listed did not participate in practice on the Week 16 team report because of a back injury. Check the official inactive list before kickoff.",
       "projectionFactor": 1
     }
   ]
