@@ -12,5 +12,19 @@
     "sourceName": "Los Angeles Rams transactions",
     "sourceUrl": "https://www.therams.com/team/transactions/",
     "detail": "The Rams placed Puka Nacua on injured reserve on November 12. He must miss at least four games: Weeks 10, 12, 13 and 14, with a Week 11 bye. Availability after that requires a new report; this is not a predicted return date."
+  },
+  {
+    "slug": "saquon-barkley-rb",
+    "season": 2026,
+    "fromWeek": 16,
+    "throughWeek": 18,
+    "status": "Injured reserve",
+    "injury": "Neck",
+    "projectionFactor": 0,
+    "effectiveDate": "2026-12-23",
+    "verifiedAt": "2026-12-24T02:54:23Z",
+    "sourceName": "Philadelphia Eagles official team release",
+    "sourceUrl": "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
+    "detail": "Philadelphia announced on December 23 that Barkley was placed on injured reserve with a neck injury, ending his season. He is unavailable throughout Weeks 16\u201318; this is not a projected return date."
   }
 ]

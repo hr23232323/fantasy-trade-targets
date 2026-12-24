@@ -1,6 +1,7 @@
 import releaseJson from "../../../data/injury-news.json";
 import { getPlayerPage } from "./player-pages";
 import { nflversePlayerRelease } from "./nflverse";
+import { getReviewedAvailability } from "./availability";
 
 export type InjuryNewsUpdate = {
   slug: string;
@@ -28,6 +29,8 @@ export function getCurrentInjuryNews(week: number) {
   return injuryNewsRelease.updates.flatMap((update) => {
     const player = getPlayerPage(update.slug);
     const context = nflversePlayerRelease.players[update.slug];
-    return player ? [{ ...update, name: player.name, team: context?.roster?.team ?? null, position: context?.roster?.position ?? null }] : [];
+    const correction = getReviewedAvailability(update.slug, week);
+    return player ? [{ ...update, ...(correction ?? {}), name: player.name, team: context?.roster?.team ?? null, position: context?.roster?.position ?? null,
+      reviewedSource: correction ? { name: correction.sourceName, url: correction.sourceUrl, effectiveDate: correction.effectiveDate } : null }] : [];
   });
 }
