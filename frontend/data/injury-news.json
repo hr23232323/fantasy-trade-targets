@@ -1,18 +1,46 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T12:14:37.793Z",
+  "updatedAt": "2026-12-26T11:42:51.462Z",
   "week": 16,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-25T12:14:37.793Z"
+    "publishedAt": "2026-12-26T11:42:51.462Z"
   },
   "updates": [
+    {
+      "slug": "bijan-robinson-rb",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Bijan Robinson is listed out on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "drake-london-wr",
+      "status": "Out",
+      "injury": "Concussion",
+      "detail": "Drake London is listed out on the Week 16 team report because of concussion. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "carnell-tate-wr",
+      "status": "Out",
+      "injury": "Ankle",
+      "detail": "Carnell Tate is listed out on the Week 16 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
     {
       "slug": "zach-charbonnet-rb",
       "status": "Out",
       "injury": "Concussion",
       "detail": "Zach Charbonnet is listed out on the Week 16 team report because of concussion. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "mike-evans-wr",
+      "status": "Out",
+      "injury": "Achilles",
+      "detail": "Mike Evans is listed out on the Week 16 team report because of an achilles injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0
     },
     {
@@ -23,6 +51,34 @@
       "projectionFactor": 0
     },
     {
+      "slug": "deebo-samuel-wr",
+      "status": "Out",
+      "injury": "Shoulder",
+      "detail": "Deebo Samuel is listed out on the Week 16 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "michael-mayer-te",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Michael Mayer is listed out on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "bucky-irving-rb",
+      "status": "Out",
+      "injury": "Ankle",
+      "detail": "Bucky Irving is listed out on the Week 16 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "drake-maye-qb",
+      "status": "Out",
+      "injury": "Fibula",
+      "detail": "Drake Maye is listed out on the Week 16 team report because of a fibula injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
       "slug": "saquon-barkley-rb",
       "status": "Out",
       "injury": "Neck",
@@ -30,67 +86,11 @@
       "projectionFactor": 0
     },
     {
-      "slug": "chase-brown-rb",
-      "status": "Questionable",
-      "injury": "Ankle",
-      "detail": "Chase Brown is listed questionable on the Week 16 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
-    },
-    {
-      "slug": "tank-dell-wr",
-      "status": "Questionable",
-      "injury": "Abdomen",
-      "detail": "Tank Dell is listed questionable on the Week 16 team report because of an abdomen injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
-    },
-    {
-      "slug": "amon-ra-st-brown-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Ribs",
-      "detail": "Amon-Ra St. Brown is listed did not participate in practice on the Week 16 team report because of a ribs injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "bijan-robinson-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Knee",
-      "detail": "Bijan Robinson is listed did not participate in practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "carnell-tate-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Ankle",
-      "detail": "Carnell Tate is listed did not participate in practice on the Week 16 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "mike-evans-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Achilles",
-      "detail": "Mike Evans is listed did not participate in practice on the Week 16 team report because of an achilles injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "jalen-coker-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Quadricep",
-      "detail": "Jalen Coker is listed did not participate in practice on the Week 16 team report because of a quadricep injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "deebo-samuel-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Shoulder",
-      "detail": "Deebo Samuel is listed did not participate in practice on the Week 16 team report because of a shoulder injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "pat-freiermuth-te",
-      "status": "Did Not Participate In Practice",
-      "injury": "Knee",
-      "detail": "Pat Freiermuth is listed did not participate in practice on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
+      "slug": "tre-harris-wr",
+      "status": "Out",
+      "injury": "Back",
+      "detail": "Tre' Harris is listed out on the Week 16 team report because of a back injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
     }
   ]
 }
