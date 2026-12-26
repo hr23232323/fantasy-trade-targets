@@ -30,3 +30,12 @@ export function lineupStatusLabel(status) {
     default: return "Check kickoff before setting your lineup";
   }
 }
+
+// The board is an archive of projections until the reader's kickoff state is known.
+export function lineupComparisonLabel(left, right, now, close, gap) {
+  const states = [lineupStatus(left, now), lineupStatus(right, now)];
+  if (states.some((state) => state === "final" || state === "locked")) return "Locked · projection only";
+  if (states.includes("unknown")) return "Kickoff unconfirmed";
+  if (!states.every((state) => state === "open")) return "Projection only";
+  return close ? "Close projection" : `${gap.toFixed(1)}-point projection gap`;
+}

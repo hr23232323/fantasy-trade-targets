@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { lineupStatus, lineupStatusLabel, type LineupKickoff } from "../lib/start-sit-kickoff.mjs";
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { lineupComparisonLabel, lineupStatus, lineupStatusLabel, type LineupKickoff } from "../lib/start-sit-kickoff.mjs";
 
 // Read the browser clock after hydration so cached HTML never asserts a live start.
 export function useStartSitClock(games: readonly LineupKickoff[]) {
@@ -51,4 +51,18 @@ export function StartSitGameStatus({ game }: { game: LineupKickoff }) {
   const games = useMemo(() => [game], [game]);
   const now = useStartSitClock(games);
   return <>{lineupStatusLabel(lineupStatus(game, now))}</>;
+}
+
+// A single shared timer for the overview, rather than one listener per card.
+const BoardClock = createContext<number | null>(null);
+export function StartSitBoardClock({ games, children }: { games: readonly LineupKickoff[]; children: ReactNode }) {
+  const now = useStartSitClock(games);
+  return <BoardClock.Provider value={now}>{children}</BoardClock.Provider>;
+}
+
+export function StartSitBoardStatus({ left, right, close, gap }: {
+  left: LineupKickoff; right: LineupKickoff; close: boolean; gap: number;
+}) {
+  const now = useContext(BoardClock);
+  return <>{lineupComparisonLabel(left, right, now, close, gap)}</>;
 }

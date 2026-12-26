@@ -119,6 +119,9 @@ test("start/sit pages answer the query, grade results, and stay connected", () =
   assert.match(hub, /Who should I/);
   assert.match(hub, /Standard · Half PPR · PPR/);
   assert.match(hub, /leftUnavailable - rightUnavailable \|\| left\.decision\.winner\.gap - right\.decision\.winner\.gap/);
+  assert.match(hub, /StartSitBoardClock games=/);
+  assert.match(hub, /StartSitBoardStatus left=\{decision.left.lineup\} right=\{decision.right.lineup\}/);
+  assert.doesNotMatch(hub, /Close call|point lean|>over<|Open decision/);
   assert.match(detail, /StartSitVerdict/);
   assert.match(detail, /Higher projection/);
   assert.match(detail, /ProjectionCard/);
