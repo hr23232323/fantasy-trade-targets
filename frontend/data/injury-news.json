@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T11:42:51.462Z",
+  "updatedAt": "2026-12-27T11:49:52.115Z",
   "week": 16,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2026-12-26T11:42:51.462Z"
+    "publishedAt": "2026-12-27T11:49:52.115Z"
   },
   "updates": [
     {
@@ -58,6 +58,13 @@
       "projectionFactor": 0
     },
     {
+      "slug": "pat-freiermuth-te",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Pat Freiermuth is listed out on the Week 16 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
       "slug": "michael-mayer-te",
       "status": "Out",
       "injury": "Knee",
@@ -83,13 +90,6 @@
       "status": "Out",
       "injury": "Neck",
       "detail": "Saquon Barkley is listed out on the Week 16 team report because of a neck injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0
-    },
-    {
-      "slug": "tre-harris-wr",
-      "status": "Out",
-      "injury": "Back",
-      "detail": "Tre' Harris is listed out on the Week 16 team report because of a back injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0
     }
   ]
