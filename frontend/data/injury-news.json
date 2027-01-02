@@ -1,13 +1,83 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T13:41:20.864Z",
+  "updatedAt": "2027-01-02T12:12:49.897Z",
   "week": 17,
   "source": {
     "name": "nflverse weekly injury reports",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-    "publishedAt": "2027-01-01T13:41:20.864Z"
+    "publishedAt": "2027-01-02T12:12:49.897Z"
   },
   "updates": [
+    {
+      "slug": "christian-mccaffrey-rb",
+      "status": "Out",
+      "injury": "kidney",
+      "detail": "Christian McCaffrey is listed out on the Week 17 team report because of a kidney injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "devonta-smith-wr",
+      "status": "Out",
+      "injury": "Calf",
+      "detail": "DeVonta Smith is listed out on the Week 17 team report because of a calf injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "carnell-tate-wr",
+      "status": "Out",
+      "injury": "Ankle",
+      "detail": "Carnell Tate is listed out on the Week 17 team report because of an ankle injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "davante-adams-wr",
+      "status": "Out",
+      "injury": "Hamstring",
+      "detail": "Davante Adams is listed out on the Week 17 team report because of a hamstring injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "mike-evans-wr",
+      "status": "Out",
+      "injury": "Achilles",
+      "detail": "Mike Evans is listed out on the Week 17 team report because of an achilles injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "dj-moore-wr",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "DJ Moore is listed out on the Week 17 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "kyle-monangai-rb",
+      "status": "Out",
+      "injury": "Knee",
+      "detail": "Kyle Monangai is listed out on the Week 17 team report because of a knee injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "deebo-samuel-wr",
+      "status": "Out",
+      "injury": "Shoulder",
+      "detail": "Deebo Samuel is listed out on the Week 17 team report because of a shoulder injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "jj-mccarthy-qb",
+      "status": "Out",
+      "injury": "Thumb",
+      "detail": "J.J. McCarthy is listed out on the Week 17 team report because of a thumb injury. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
+    {
+      "slug": "mike-washington-rb",
+      "status": "Out",
+      "injury": "Concussion",
+      "detail": "Mike Washington is listed out on the Week 17 team report because of concussion. Check the official inactive list before kickoff.",
+      "projectionFactor": 0
+    },
     {
       "slug": "xavier-worthy-wr",
       "status": "Out",
@@ -21,76 +91,6 @@
       "injury": "Hamstring",
       "detail": "Brian Thomas is listed out on the Week 17 team report because of a hamstring injury. Check the official inactive list before kickoff.",
       "projectionFactor": 0
-    },
-    {
-      "slug": "stefon-diggs-wr",
-      "status": "Questionable",
-      "injury": "Illness",
-      "detail": "Stefon Diggs is listed questionable on the Week 17 team report because of illness. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
-    },
-    {
-      "slug": "travis-hunter-wr",
-      "status": "Questionable",
-      "injury": "Thumb",
-      "detail": "Travis Hunter is listed questionable on the Week 17 team report because of a thumb injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
-    },
-    {
-      "slug": "tre-harris-wr",
-      "status": "Questionable",
-      "injury": "Back",
-      "detail": "Tre' Harris is listed questionable on the Week 17 team report because of a back injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 0.88
-    },
-    {
-      "slug": "jahmyr-gibbs-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Ankle",
-      "detail": "Jahmyr Gibbs is listed did not participate in practice on the Week 17 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "christian-mccaffrey-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "kidney",
-      "detail": "Christian McCaffrey is listed did not participate in practice on the Week 17 team report because of a kidney injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "ceedee-lamb-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Concussion",
-      "detail": "CeeDee Lamb is listed did not participate in practice on the Week 17 team report because of concussion. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "devonta-smith-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Calf",
-      "detail": "DeVonta Smith is listed did not participate in practice on the Week 17 team report because of a calf injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "carnell-tate-wr",
-      "status": "Did Not Participate In Practice",
-      "injury": "Ankle",
-      "detail": "Carnell Tate is listed did not participate in practice on the Week 17 team report because of an ankle injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "josh-jacobs-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Quadricep",
-      "detail": "Josh Jacobs is listed did not participate in practice on the Week 17 team report because of a quadricep injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
-    },
-    {
-      "slug": "rhamondre-stevenson-rb",
-      "status": "Did Not Participate In Practice",
-      "injury": "Knee",
-      "detail": "Rhamondre Stevenson is listed did not participate in practice on the Week 17 team report because of a knee injury. Check the official inactive list before kickoff.",
-      "projectionFactor": 1
     }
   ]
 }
